@@ -29,4 +29,12 @@
     {%- assign au = au | replace: n, b -%}
   {%- endfor -%}
 {%- endfor -%}
+{%- for p in site.data.members.former -%}
+  {%- capture b -%}<strong>{{ p.name_en }}</strong>{%- endcapture -%}
+  {%- assign au = au | replace: p.name_en, b -%}
+  {%- for n in p.pub_names -%}
+    {%- capture b -%}<strong>{{ n }}</strong>{%- endcapture -%}
+    {%- assign au = au | replace: n, b -%}
+  {%- endfor -%}
+{%- endfor -%}
 <span class="au">{{ au | replace: "¹", "<sup class='au-mark'>1</sup>" | replace: "*", "<sup class='au-mark'>*</sup>" | replace: ", ", "</span>, <span class='au'>" }}</span>
