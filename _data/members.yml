@@ -89,13 +89,6 @@ groups:
         photo: Su-Yeon Shin.jpg
   - title: Undergraduate Interns
     members:
-      - name_en: Gyeong-Seo Hong
-        name_kr: 홍경서
-        role: Undergraduate Intern
-        period: 2026.04 –
-        email: rudtj724@gmail.com
-        interests: 3D Nano-Printing
-        photo: Gyeong-Seo Hong.jpg
       - name_en: Jeong-an Kim
         name_kr: 김정안
         role: Undergraduate Intern
@@ -125,20 +118,6 @@ groups:
         interests: Colorimetric Sensors · 3D Nano-Printing · CNT 3D Circuits
         photo: Min-Ki Choi.jpg
         scholar: https://scholar.google.com/citations?user=L2a2UPoAAAAJ&hl=ko
-      - name_en: Soo-Yeon Kwon
-        name_kr: 권수연
-        role: Undergraduate Intern
-        period: 2026.01 –
-        email: sunny060704@naver.com
-        interests: Colorimetric Sensors · 3D Nano-Printing
-        photo: Soo-Yeon Kwon.jpg
-      - name_en: Sun-Hwa Lee
-        name_kr: 이선화
-        role: Undergraduate Intern
-        period: 2026.02 –
-        email: sunhwa0916123@gmail.com
-        interests: Bio Sensors · 3D Nano-Printing
-        photo: Sun-Hwa Lee.jpg
       - name_en: Jun-Young Park
         name_kr: 박준영
         role: Undergraduate Intern
@@ -168,3 +147,16 @@ alumni:
     pub_names: ["Jaemin Kim"]
     name_kr: 김재민
     note: Undergraduate Intern (2025.02)
+former:
+  - name_en: Gyeong-Seo Hong
+    name_kr: 홍경서
+    note: Undergraduate Intern (2026.04 – 2026.11)
+    photo: Gyeong-Seo Hong.jpg
+  - name_en: Sun-Hwa Lee
+    name_kr: 이선화
+    note: Undergraduate Intern (2026.02 – 2026.11)
+    photo: Sun-Hwa Lee.jpg
+  - name_en: Soo-Yeon Kwon
+    name_kr: 권수연
+    note: Undergraduate Intern (2026.01 – 2026.11)
+    photo: Soo-Yeon Kwon.jpg

@@ -139,6 +139,16 @@ content:
           - { name: note, label: "비고 (예: M.S. (2026.02))", type: string }
           - { name: photo, label: "사진 파일명 (assets/img/members/ 안)", type: string }
           - { name: pub_names, label: "논문에 다르게 적힌 영문 이름 (예: Jaemin Kim) — 논문 목록에서 굵게 표시", type: string, list: true }
+      - name: former
+        label: "전 구성원 (졸업 전에 나간 사람)"
+        type: object
+        list: true
+        fields:
+          - { name: name_en, label: "영문 이름", type: string }
+          - { name: name_kr, label: "한글 이름", type: string }
+          - { name: note, label: "비고 (예: Undergraduate Intern (2026.01 – 2026.11))", type: string }
+          - { name: photo, label: "사진 파일명 (assets/img/members/ 안)", type: string }
+          - { name: pub_names, label: "논문에 다르게 적힌 영문 이름 — 논문 목록에서 굵게 표시", type: string, list: true }
 
   - name: research
     label: "🔬 Research (연구 분야)"
