@@ -82,7 +82,7 @@ permalink: /members/
 
   <!-- Alumni -->
   <div class="member-section" style="padding-bottom:80px">
-    <h2 class="member-section-title">{% include t.html en="Alumni" ko="졸업생" %}</h2>
+    <h2 class="member-section-title">{% include t.html en="Alumni" ko="졸업생 · 이전 멤버" %}</h2>
     <div class="member-grid">
       {% for a in m.alumni %}
       <article class="member-card reveal">
@@ -95,7 +95,7 @@ permalink: /members/
         </div>
         <div class="member-body">
           <h3 class="member-name"><span class="en">{{ a.name_en }}<span class="kr">{{ a.name_kr }}</span></span><span class="ko">{{ a.name_kr }}<span class="kr">{{ a.name_en }}</span></span></h3>
-          <p class="member-role">{% include t.html en="Alumni" ko="졸업생" %}</p>
+          <p class="member-role">{% if a.former %}{% include t.html en="Former Member" ko="이전 멤버" %}{% else %}{% include t.html en="Alumni" ko="졸업생" %}{% endif %}</p>
           <p class="member-since">{{ a.note }}</p>
         </div>
       </article>
