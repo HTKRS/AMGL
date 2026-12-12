@@ -140,7 +140,7 @@ content:
           - { name: photo, label: "사진 파일명 (assets/img/members/ 안)", type: string }
           - { name: pub_names, label: "논문에 다르게 적힌 영문 이름 (예: Jaemin Kim) — 논문 목록에서 굵게 표시", type: string, list: true }
       - name: former
-        label: "전 구성원 (졸업 전에 나간 사람)"
+        label: "이전 구성원 (졸업 전에 나간 사람)"
         type: object
         list: true
         fields:

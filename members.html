@@ -82,7 +82,7 @@ permalink: /members/
 
   <!-- Alumni -->
   <div class="member-section" style="padding-bottom:80px">
-    <h2 class="member-section-title">{% include t.html en="Alumni" ko="졸업생" %}</h2>
+    <h2 class="member-section-title">{% if m.former and m.former.size > 0 %}{% include t.html en="Alumni &amp; Former Members" ko="졸업생 및 이전 구성원" %}{% else %}{% include t.html en="Alumni" ko="졸업생" %}{% endif %}</h2>
     <div class="member-grid">
       {% for a in m.alumni %}
       <article class="member-card reveal">
@@ -100,14 +100,7 @@ permalink: /members/
         </div>
       </article>
       {% endfor %}
-    </div>
-  </div>
-
-  {% if m.former and m.former.size > 0 %}
-  <!-- Former Members (졸업 전에 연구실을 떠난 구성원) -->
-  <div class="member-section" style="padding-bottom:80px">
-    <h2 class="member-section-title">{% include t.html en="Former Members" ko="전 구성원" %}</h2>
-    <div class="member-grid">
+      {%- comment -%} 이전 구성원: 졸업 전에 연구실을 떠난 사람 (졸업생 뒤에 이어서 표시) {%- endcomment -%}
       {% for a in m.former %}
       <article class="member-card reveal">
         <div class="member-photo">
@@ -116,6 +109,17 @@ permalink: /members/
           {% else %}
           <div class="member-avatar av-{{ forloop.index0 | modulo: 5 }}">{{ a.name_en | slice: 0 }}</div>
           {% endif %}
+        </div>
+        <div class="member-body">
+          <h3 class="member-name"><span class="en">{{ a.name_en }}<span class="kr">{{ a.name_kr }}</span></span><span class="ko">{{ a.name_kr }}<span class="kr">{{ a.name_en }}</span></span></h3>
+          <p class="member-role">{% include t.html en="Former Member" ko="이전 구성원" %}</p>
+          <p class="member-since">{{ a.note }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+
         </div>
         <div class="member-body">
           <h3 class="member-name"><span class="en">{{ a.name_en }}<span class="kr">{{ a.name_kr }}</span></span><span class="ko">{{ a.name_kr }}<span class="kr">{{ a.name_en }}</span></span></h3>
