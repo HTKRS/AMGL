@@ -8,19 +8,19 @@ permalink: /publications/
 <div class="wrap">
   <div class="page-head">
     <h1 class="page-title">{% include t.html en="Publications" ko="논문" %}</h1>
-    <p class="page-intro"><span class="en">Peer-reviewed journal papers, conference presentations, and patents from {{ site.data.settings.lab_short }}.{% if site.data.members.professor.scholar %} The full, up-to-date list with citation counts is on <a href="{{ site.data.members.professor.scholar }}" target="_blank" rel="noopener">Google Scholar ↗</a>.{% endif %}</span><span class="ko">{{ site.data.settings.lab_short }}의 학술지 논문, 학회 발표, 특허 목록입니다.{% if site.data.members.professor.scholar %} 인용수를 포함한 최신 전체 목록은 <a href="{{ site.data.members.professor.scholar }}" target="_blank" rel="noopener">Google Scholar ↗</a>에서 보실 수 있습니다.{% endif %}</span></p>
-    <p class="pubs-legend"><span class="en"><sup class="au-mark">1</sup> First or co-first author&ensp;·&ensp;<sup class="au-mark">*</sup> Corresponding author&ensp;·&ensp;<strong>Bold</strong> AMGL members&ensp;·&ensp;IF · Q · JCR %: JCR 2025, best-ranked category</span><span class="ko"><sup class="au-mark">1</sup> 제1저자·공동제1저자&ensp;·&ensp;<sup class="au-mark">*</sup> 교신저자&ensp;·&ensp;<strong>굵게</strong> AMGL 구성원&ensp;·&ensp;IF · Q · JCR %: JCR 2025, 최상위 분야 기준</span></p>
+    <p class="page-intro"><span class="en">Peer-reviewed journal papers, conference presentations, and patents from {{ site.data.settings.lab_short }}.{% if site.data.members.professor.scholar %} The full, up-to-date list with citation counts is on <a href="{{ site.data.members.professor.scholar }}" target="_blank" rel="noopener">Google Scholar</a>.{% endif %}</span><span class="ko">{{ site.data.settings.lab_short }}의 학술지 논문, 학회 발표, 특허 목록입니다.{% if site.data.members.professor.scholar %} 인용수를 포함한 최신 전체 목록은 <a href="{{ site.data.members.professor.scholar }}" target="_blank" rel="noopener">Google Scholar</a>에서 보실 수 있습니다.{% endif %}</span></p>
+    <p class="pubs-legend"><span class="en"><sup class="au-mark">1</sup> First or co-first author&emsp;<sup class="au-mark">*</sup> Corresponding author&emsp;<strong>Bold</strong> AMGL members&emsp;IF · Q · JCR %: JCR 2025, best-ranked category</span><span class="ko"><sup class="au-mark">1</sup> 제1저자·공동제1저자&emsp;<sup class="au-mark">*</sup> 교신저자&emsp;<strong>굵게</strong> AMGL 구성원&emsp;IF · Q · JCR %: JCR 2025, 최상위 분야 기준</span></p>
   </div>
 
-  <div class="section" style="padding-top:40px">
+  <div class="section page-body">
     <div class="pubs-toolbar" id="pubsFilter">
-      <button class="pill-btn active" data-filter="all">{% include t.html en="All" ko="전체" %} ({{ pubs | size }})</button>
+      <button class="filter-btn active" data-filter="all">{% include t.html en="All" ko="전체" %} ({{ pubs | size }})</button>
       {% assign j = pubs | where: "type", "journal" %}
       {% assign c = pubs | where: "type", "conference" %}
       {% assign pt = pubs | where: "type", "patent" %}
-      <button class="pill-btn" data-filter="journal">{% include t.html en="Journal" ko="학술지" %} ({{ j | size }})</button>
-      <button class="pill-btn" data-filter="conference">{% include t.html en="Conference" ko="학회" %} ({{ c | size }})</button>
-      <button class="pill-btn" data-filter="patent">{% include t.html en="Patents" ko="특허" %} ({{ pt | size }})</button>
+      <button class="filter-btn" data-filter="journal">{% include t.html en="Journal" ko="학술지" %} ({{ j | size }})</button>
+      <button class="filter-btn" data-filter="conference">{% include t.html en="Conference" ko="학회" %} ({{ c | size }})</button>
+      <button class="filter-btn" data-filter="patent">{% include t.html en="Patents" ko="특허" %} ({{ pt | size }})</button>
     </div>
 
     {% assign total = pubs | size %}
@@ -28,31 +28,24 @@ permalink: /publications/
     {% assign years = pubs | group_by: "year" %}
     {% for yr in years %}
     <div class="pub-year-block">
-      <div class="pub-year-head reveal">
+      <div class="pub-year-head">
         <h3>{{ yr.name }}</h3>
-        <span class="line"></span>
-        <span class="section-note">{{ yr.items | size }} {% include t.html en="items" ko="건" %}</span>
+                <span class="pub-year-count">{{ yr.items | size }}{% include t.html en=" items" ko="건" %}</span>
       </div>
       {% for pub in yr.items %}
       {% assign counter = counter | plus: 1 %}
       {% assign num = total | minus: counter | plus: 1 %}
-      <article class="pub-entry reveal" data-type="{{ pub.type }}">
+      <article class="pub-entry" data-type="{{ pub.type }}">
         <span class="num">[{{ num }}]</span>
         <div>
-          <div class="pub-badges">
-            <span class="badge">{{ pub.journal }}</span>
-            {% include pub-tag.html pub=pub %}
-            {% if pub.type == 'patent' %}<span class="badge soft">Patent</span>{% endif %}
-            {% if pub.type == 'conference' %}<span class="badge soft">Conference</span>{% endif %}
-          </div>
           <h4 class="pe-title">{% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% elsif pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h4>
           <p class="pe-authors">{% include authors.html authors=pub.authors %}</p>
-          <p class="pe-venue">{{ pub.journal }}, {{ pub.info }} ({{ pub.year }})</p>
+          <p class="pe-venue"><span class="pub-journal">{{ pub.journal }}</span>, {{ pub.info }} ({{ pub.year }})<span class="pub-badges-inline">{% include pub-tag.html pub=pub %}{% if pub.type == 'patent' %}<span class="badge soft">Patent</span>{% endif %}{% if pub.type == 'conference' %}<span class="badge soft">Conference</span>{% endif %}</span></p>
           {% if pub.doi or pub.url %}
           <div class="pe-links">
-            {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">DOI ↗</a>{% endif %}
-            {% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{% if pub.type == 'patent' %}Patent{% else %}Link{% endif %} ↗</a>{% endif %}
-            {% if pub.cover_doi %}<a href="https://doi.org/{{ pub.cover_doi }}" target="_blank" rel="noopener">Cover ↗</a>{% endif %}
+            {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+            {% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{% if pub.type == 'patent' %}Patent{% else %}Link{% endif %}</a>{% endif %}
+            {% if pub.cover_doi %}<a href="https://doi.org/{{ pub.cover_doi }}" target="_blank" rel="noopener">Cover</a>{% endif %}
           </div>
           {% endif %}
         </div>
@@ -62,19 +55,19 @@ permalink: /publications/
     {% endfor %}
   </div>
 
-  <div class="section" id="presentations" style="padding-top:20px">
-    <div class="section-head reveal">
-      <h2 class="section-title" style="font-size:26px">{% include t.html en="Conference Presentations" ko="학회 발표" %}</h2>
+  <div class="section" id="presentations">
+    <div class="section-head">
+      <h2 class="section-title">{% include t.html en="Conference Presentations" ko="학회 발표" %}</h2>
       {% assign pres = site.data.presentations %}
-      {% if pres.size > 0 %}<span class="section-note">{{ pres | size }} {% include t.html en="items" ko="건" %}</span>{% else %}<span class="badge soft">{% include t.html en="Coming soon" ko="준비중" %}</span>{% endif %}
+      {% if pres.size > 0 %}<span class="pub-year-count">{{ pres | size }}{% include t.html en=" items" ko="건" %}</span>{% else %}<span class="badge soft">{% include t.html en="Coming soon" ko="준비중" %}</span>{% endif %}
     </div>
     {% if pres.size > 0 %}
     <div class="pres-list">
       {% for c in pres %}
-      <article class="pres-item reveal">
+      <article class="pres-item">
         <div class="pres-date">{{ c.date }}</div>
         <div>
-          <div class="pub-badges"><span class="badge">{{ c.conference }}</span>{% if c.kind %}<span class="badge soft">{{ c.kind }}</span>{% endif %}{% if c.award and c.award != "" %}<span class="badge gold">{{ c.award }}</span>{% endif %}</div>
+          <div class="pub-badges"><span class="pub-journal">{{ c.conference }}</span>{% if c.kind %}<span class="badge soft">{{ c.kind }}</span>{% endif %}{% if c.award and c.award != "" %}<span class="badge gold">{{ c.award }}</span>{% endif %}</div>
           <h4 class="pe-title">{% if c.url and c.url != "" %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h4>
           <p class="pe-authors">{% include authors.html authors=c.authors %}</p>
           <p class="pe-venue">{{ c.conference }}{% if c.place %}, {{ c.place }}{% endif %} ({{ c.date }})</p>

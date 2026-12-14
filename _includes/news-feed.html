@@ -33,7 +33,7 @@
     {%- unless cur_year == "" -%}</div></div>{%- endunless -%}
     {%- assign cur_year = yr -%}
     {%- assign ycount = 0 -%}{%- for kk in keys -%}{%- assign yy = kk | slice: 0, 4 -%}{%- if yy == yr -%}{%- assign ycount = ycount | plus: 1 -%}{%- endif -%}{%- endfor -%}
-    <div class="news-grid reveal" {% unless forloop.first %}style="margin-top:44px"{% endunless %}>
+    <div class="news-grid">
       <div class="news-year-col">
         <div class="news-year">{{ yr }}</div>
         <div class="news-count">{{ ycount }} {% include t.html en="updates" ko="건" %}</div>

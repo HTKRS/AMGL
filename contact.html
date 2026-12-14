@@ -11,9 +11,9 @@ permalink: /contact/
     <p class="page-intro">{% include t.html en="We are always happy to hear from prospective students and collaborators." ko="연구실 진학과 공동연구 문의를 언제나 환영합니다." %}</p>
   </div>
 
-  <div class="section" style="padding-top:40px">
+  <div class="section page-body">
     <div class="contact-grid">
-      <div class="contact-card reveal">
+      <div class="contact-card">
         <div class="contact-row">
           <span class="label">{% include t.html en="Professor" ko="교수" %}</span>
           <span class="value"><span class="en">{{ s.professor }}</span><span class="ko">{{ s.professor_ko }}</span> <a href="mailto:{{ s.email }}">{{ s.email }}</a></span>
@@ -32,9 +32,9 @@ permalink: /contact/
           <span class="value small"><span class="en">{{ s.department }}, {{ s.university }}</span><span class="ko">{{ s.university_ko }} {{ s.department_ko }}</span></span>
         </div>
       </div>
-      <div class="contact-map reveal">
+      <div class="contact-map">
         <iframe
-          src="https://maps.google.com/maps?q={{ s.map_lat }},{{ s.map_lng }}&z=16&output=embed"
+          src="https://maps.google.com/maps?q={{ s.map_lat }},{{ s.map_lng }}&hl={% if site.lang == 'ko' %}ko{% else %}en{% endif %}&z=17&output=embed"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
           title="AMGL location map"></iframe>

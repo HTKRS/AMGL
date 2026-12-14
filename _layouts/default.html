@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.data.settings.lab_short }} @ {{ site.data.settings.university }}</title>
   {% assign meta_desc = site.data.settings.meta_description | strip_newlines | strip %}
   {% if meta_desc == "" %}{% assign meta_desc = site.data.settings.about | strip_newlines | truncate: 160 %}{% endif %}
@@ -25,11 +26,6 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script>
     (function () {
-      var t = null;
-      try { t = localStorage.getItem('amgl-theme'); } catch (e) {}
-      if (t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-      }
       var l = null;
       try { l = localStorage.getItem('amgl-lang'); } catch (e) {}
       if (!l) { l = (navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'; }

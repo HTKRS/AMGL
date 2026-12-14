@@ -14,12 +14,12 @@ permalink: /members/
   <!-- Professor -->
   <div class="member-section">
     <h2 class="member-section-title">{% include t.html en="Professor" ko="교수" %}</h2>
-    <div class="prof-card reveal">
+    <div class="prof-card">
       <div class="prof-photo">
         {% if m.professor.photo != "" %}
         <img src="{{ '/assets/img/members/' | append: m.professor.photo | relative_url }}" alt="{{ m.professor.name_en }}">
         {% else %}
-        <div class="member-avatar av-0">{{ m.professor.name_en | slice: 0 }}</div>
+        <div class="member-avatar">{{ m.professor.name_en | slice: 0 }}</div>
         {% endif %}
       </div>
       <div>
@@ -29,7 +29,7 @@ permalink: /members/
         <div class="prof-meta">
           <a href="mailto:{{ m.professor.email }}">{{ m.professor.email }}</a>
           {% if m.professor.scholar and m.professor.scholar != "" %}
-          <a href="{{ m.professor.scholar }}" target="_blank" rel="noopener">Google Scholar ↗</a>
+          <a href="{{ m.professor.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
           {% endif %}
         </div>
         <div class="prof-cols">
@@ -56,12 +56,12 @@ permalink: /members/
     <h2 class="member-section-title">{% include role.html role=g.title %}</h2>
     <div class="member-grid">
       {% for p in g.members %}
-      <article class="member-card reveal">
+      <article class="member-card">
         <div class="member-photo">
           {% if p.photo and p.photo != "" %}
           <img src="{{ '/assets/img/members/' | append: p.photo | relative_url }}" alt="{{ p.name_en }}">
           {% else %}
-          <div class="member-avatar av-{{ forloop.index0 | modulo: 5 }}">{{ p.name_en | slice: 0 }}</div>
+          <div class="member-avatar">{{ p.name_en | slice: 0 }}</div>
           {% endif %}
         </div>
         <div class="member-body">
@@ -70,9 +70,9 @@ permalink: /members/
           <p class="member-interests">{{ p.interests }}</p>
           <a class="member-email" href="mailto:{{ p.email }}">{{ p.email }}</a>
           {% if p.scholar and p.scholar != "" %}
-          <a class="member-scholar" href="{{ p.scholar }}" target="_blank" rel="noopener">Google Scholar ↗</a>
+          <a class="member-scholar" href="{{ p.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
           {% endif %}
-          <p class="member-since">{% include t.html en="Since" ko="" %} {{ p.period }}</p>
+          {% assign since = p.period | remove: "–" | strip %}<p class="member-since"><span class="en">Since {{ since }}</span><span class="ko">{{ since }}부터</span></p>
         </div>
       </article>
       {% endfor %}
@@ -81,25 +81,18 @@ permalink: /members/
   {% endfor %}
 
   <!-- Alumni -->
-  <div class="member-section" style="padding-bottom:80px">
+  <div class="member-section member-section-last">
     <h2 class="member-section-title">{% include t.html en="Alumni" ko="졸업생" %}</h2>
-    <div class="member-grid">
+    <ul class="alumni-list">
       {% for a in m.alumni %}
-      <article class="member-card reveal">
-        <div class="member-photo">
-          {% if a.photo and a.photo != "" %}
-          <img src="{{ '/assets/img/members/' | append: a.photo | relative_url }}" alt="{{ a.name_en }}">
-          {% else %}
-          <div class="member-avatar av-{{ forloop.index0 | modulo: 5 }}">{{ a.name_en | slice: 0 }}</div>
-          {% endif %}
-        </div>
-        <div class="member-body">
-          <h3 class="member-name"><span class="en">{{ a.name_en }}<span class="kr">{{ a.name_kr }}</span></span><span class="ko">{{ a.name_kr }}<span class="kr">{{ a.name_en }}</span></span></h3>
-          <p class="member-role">{% include t.html en="Alumni" ko="졸업생" %}</p>
-          <p class="member-since">{{ a.note }}</p>
-        </div>
-      </article>
+      <li class="alumni-item">
+        {% if a.photo and a.photo != "" %}<img class="alumni-photo" src="{{ '/assets/img/members/' | append: a.photo | relative_url }}" alt="{{ a.name_en }}" loading="lazy">{% else %}<span class="alumni-photo member-avatar">{{ a.name_en | slice: 0 }}</span>{% endif %}
+        <span class="alumni-text">
+          <span class="member-name"><span class="en">{{ a.name_en }}<span class="kr">{{ a.name_kr }}</span></span><span class="ko">{{ a.name_kr }}<span class="kr">{{ a.name_en }}</span></span></span>
+          <span class="member-since">{{ a.note }}</span>
+        </span>
+      </li>
       {% endfor %}
-    </div>
+    </ul>
   </div>
 </div>

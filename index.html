@@ -5,153 +5,130 @@ hero: true
 ---
 {% assign s = site.data.settings %}
 
+{% assign r1 = site.data.research | first %}
 <section class="hero">
-  {% if s.hero_image != "" %}
-  <div class="hero-bg" style="background-image:url('{{ s.hero_image | relative_url }}')"></div>
-  {% else %}
-  <canvas class="hero-canvas" id="heroCanvas"></canvas>
-  {% endif %}
-  <div class="hero-content">
-    <h1 class="hero-title"><span class="bl-a">A</span><span class="bl-m">M</span><span class="bl-g">G</span>L<span class="dot">.</span></h1>
-    <p class="hero-tagline">{{ s.tagline | replace: " nano-", '<br class="m-br"> nano-' }}</p>
-    <p class="hero-sub"><span class="en">{{ s.hero_sub }}</span><span class="ko">{{ s.hero_sub_ko | replace: "구조체, ", '구조체,<br class="m-br"> ' }}</span></p>
-    <div class="hero-cta">
-      <a class="hero-btn primary" href="{{ '/research/' | relative_url }}">{% include t.html en="Research" ko="연구 분야" %} →</a>
-      <a class="hero-btn" href="{{ '/publications/' | relative_url }}">{% include t.html en="Publications" ko="논문" %}</a>
-      <a class="hero-btn" href="#recruitment">{% include t.html en="Join us" ko="모집 안내" %}</a>
+  <div class="wrap hero-grid">
+    <div class="hero-content">
+      <p class="hero-kicker"><span class="en">{{ s.department }}, {{ s.university }}</span><span class="ko">{{ s.university_ko }} {{ s.department_ko }}</span></p>
+      <h1 class="hero-title">{{ s.tagline | replace: " nano-", '<br> nano-' }}</h1>
+      <p class="hero-sub"><span class="en">{{ s.hero_sub }}</span><span class="ko">{{ s.hero_sub_ko }}</span></p>
+      <div class="hero-cta">
+        <a class="hero-btn primary" href="{{ '/research/' | relative_url }}">{% include t.html en="Research" ko="연구 분야" %}</a>
+        <a class="hero-btn" href="{{ '/publications/' | relative_url }}">{% include t.html en="Publications" ko="논문" %}</a>
+        <a class="hero-btn" href="#recruitment">{% include t.html en="Join us" ko="모집 안내" %}</a>
+      </div>
     </div>
-    {% assign journals = site.data.publications | where: "type", "journal" %}
-    {% assign q1 = site.data.publications | where: "quartile", "Q1" %}
-    {% assign ncount = 0 %}{% for g in site.data.members.groups %}{% assign ncount = ncount | plus: g.members.size %}{% endfor %}
-    <div class="hero-stats">
-      <div class="hs"><strong>{{ journals | size }}</strong><span>{% include t.html en="Journal papers" ko="학술지 논문" %}</span></div>
-      <div class="hs"><strong>{{ q1 | size }}</strong><span>{% include t.html en="Q1 papers" ko="Q1 논문" %}</span></div>
-      <div class="hs"><strong>{{ ncount }}</strong><span>{% include t.html en="Members" ko="구성원" %}</span></div>
-      <div class="hs"><strong>{{ site.data.research | size }}</strong><span>{% include t.html en="Research areas" ko="연구 분야" %}</span></div>
-    </div>
+    {% if s.hero_image != "" %}
+    <figure class="hero-figure"><img src="{{ s.hero_image | relative_url }}" alt=""></figure>
+    {% elsif r1.image %}
+    <figure class="hero-figure">
+      <a href="{{ '/research/' | relative_url }}#area-1"><img src="{{ '/assets/img/research/' | append: r1.image | relative_url }}" alt="{{ r1.title }}"></a>
+      <figcaption><span class="en">{{ r1.title }}</span><span class="ko">{{ r1.title_ko | default: r1.title }}</span></figcaption>
+    </figure>
+    {% endif %}
+  </div>
+  {% assign journals = site.data.publications | where: "type", "journal" %}
+  {% assign q1 = site.data.publications | where: "quartile", "Q1" %}
+  {% assign ncount = 0 %}{% for g in site.data.members.groups %}{% assign ncount = ncount | plus: g.members.size %}{% endfor %}
+  <div class="wrap">
+    <dl class="hero-stats">
+      <div class="hs"><dt>{% include t.html en="Journal papers" ko="학술지 논문" %}</dt><dd>{{ journals | size }}</dd></div>
+      <div class="hs"><dt>{% include t.html en="Q1 papers" ko="Q1 논문" %}</dt><dd>{{ q1 | size }}</dd></div>
+      <div class="hs"><dt>{% include t.html en="Members" ko="구성원" %}</dt><dd>{{ ncount }}</dd></div>
+      <div class="hs"><dt>{% include t.html en="Research areas" ko="연구 분야" %}</dt><dd>{{ site.data.research | size }}</dd></div>
+    </dl>
   </div>
 </section>
 
 <section class="about-strip">
   <div class="wrap">
-    <div class="about-grid reveal">
+    <div class="about-grid">
       <h2 class="about-label"><span class="en">Printing the <em>nano-world</em>, one meniscus at a time.</span><span class="ko">메니스커스 한 방울로 <em>나노 세계</em>를 프린팅합니다.</span></h2>
       <div>
         <p class="about-text"><span class="en">{{ s.about }}</span><span class="ko">{{ s.about_ko }}</span></p>
-        <div class="about-keywords">
-          <span class="tag">Meniscus-Guided 3D Nanoprinting</span>
-          <span class="tag">Plasmonics · SERS</span>
-          <span class="tag">Bio-Nano Hybrids</span>
-          <span class="tag">Soft Microactuators</span>
-        </div>
+        <ul class="about-keywords">
+          <li>Meniscus-Guided 3D Nanoprinting</li>
+          <li>Plasmonics · SERS</li>
+          <li>Bio-Nano Hybrids</li>
+          <li>Soft Microactuators</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section alt" id="news">
+<section class="section" id="research">
   <div class="wrap">
-    <div class="section-head reveal">
-      <h2 class="section-title">{% include t.html en="News" ko="소식" %}</h2>
-      <a class="section-note" href="{{ '/news/' | relative_url }}">{% include t.html en="All news →" ko="전체 소식 →" %}</a>
-    </div>
-    {% include news-feed.html limit=6 %}
-    <p class="center" style="margin-top:36px">
-      <a class="pill-btn" href="{{ '/news/' | relative_url }}">{% include t.html en="All news" ko="전체 소식 보기" %} <span class="arrow">→</span></a>
-    </p>
-  </div>
-</section>
-
-<section class="section" id="publications">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <h2 class="section-title">{% include t.html en="Selected Publications" ko="대표 논문" %}</h2>
-      <span class="section-note">{% include t.html en="Recent Highlights" ko="최근 주요 성과" %}</span>
-    </div>
-    <div class="pub-list">
-      {% assign selected_all = site.data.publications | where_exp: "p", "p.selected == true" %}
-      {% assign selected = "" | split: "" %}{% for p in selected_all limit: 6 %}{% assign selected = selected | push: p %}{% endfor %}
-      {% for pub in selected %}
-      <article class="pub-item reveal">
-        <div class="pub-index">{{ forloop.index | prepend: "00" | slice: -2, 2 }}<br><small>/ {{ selected | size | prepend: "00" | slice: -2, 2 }}</small></div>
-        <div>
-          <div class="pub-badges">
-            <span class="badge">{{ pub.journal }}</span>
-            {% include pub-tag.html pub=pub %}
-            <span class="pub-badges-right"><span class="badge soft">{{ pub.year }}</span>{% if pub.doi %}<a class="badge link" href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">DOI ↗</a>{% elsif pub.url %}<a class="badge link" href="{{ pub.url }}" target="_blank" rel="noopener">Link ↗</a>{% endif %}</span>
-          </div>
-          <h3 class="pub-title">{% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% elsif pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
-          <p class="pub-authors">{% include authors.html authors=pub.authors %}</p>
-          <p class="pub-venue">{{ pub.journal }}, {{ pub.info }} ({{ pub.year }})</p>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-    <p class="center" style="margin-top:36px">
-      <a class="pill-btn" href="{{ '/publications/' | relative_url }}">{% include t.html en="View full archive" ko="전체 논문 보기" %} <span class="arrow">→</span></a>
-    </p>
-  </div>
-</section>
-
-<section class="section alt" id="research">
-  <div class="wrap">
-    <div class="section-head reveal">
+    <div class="section-head">
       <h2 class="section-title">{% include t.html en="Research" ko="연구 분야" %}</h2>
-      <span class="section-note">{{ site.data.research | size }} {% include t.html en="Areas" ko="개 분야" %}</span>
+      <a class="section-link" href="{{ '/research/' | relative_url }}">{% include t.html en="Explore research" ko="연구 분야 자세히 보기" %}</a>
     </div>
     <div class="research-grid">
       {% for r in site.data.research %}
       {% assign fig = nil %}
       {% if r.image %}{% assign figpath = "/assets/img/research/" | append: r.image %}{% assign fig = site.static_files | where: "path", figpath | first %}{% endif %}
-      <article class="research-card reveal">
-        {% if fig %}
-        <a class="rc-head rc-figure" href="{{ '/research/' | relative_url }}#area-{{ forloop.index }}">
-          <span class="rc-num rk-{{ r.color }}">{{ forloop.index | prepend: "00" | slice: -2, 2 }}</span>
-          <img src="{{ '/assets/img/research/' | append: r.image | relative_url }}" alt="{{ r.title }}" loading="lazy">
+      <article class="research-card">
+        <a class="rc-head{% if fig %} rc-figure{% endif %}" href="{{ '/research/' | relative_url }}#area-{{ forloop.index }}">
+          {% if fig %}<img src="{{ '/assets/img/research/' | append: r.image | relative_url }}" alt="{{ r.title }}" loading="lazy">{% else %}{% include icon.html name=r.icon %}{% endif %}
         </a>
-        {% else %}
-        <div class="rc-head rc-{{ r.color }}">
-          <span class="rc-num">{{ forloop.index | prepend: "00" | slice: -2, 2 }}</span>
-          {% include icon.html name=r.icon %}
-        </div>
-        {% endif %}
-        <div class="rc-body">
-          <h3 class="rc-title"><a href="{{ '/research/' | relative_url }}#area-{{ forloop.index }}"><span class="en">{{ r.title }}</span><span class="ko">{{ r.title_ko | default: r.title }}</span></a></h3>
-          <div class="rc-tags">
-            {% for t in r.tags limit: 4 %}<span class="tag">{{ t }}</span>{% endfor %}
-          </div>
+        <h3 class="rc-title"><a href="{{ '/research/' | relative_url }}#area-{{ forloop.index }}"><span class="en">{{ r.title }}</span><span class="ko">{{ r.title_ko | default: r.title }}</span></a></h3>
+        <p class="rc-tags">{% for t in r.tags limit: 4 %}<span class="tag">{{ t }}</span>{% endfor %}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="publications">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title">{% include t.html en="Selected Publications" ko="대표 논문" %}</h2>
+      <a class="section-link" href="{{ '/publications/' | relative_url }}">{% include t.html en="View full archive" ko="전체 논문 보기" %}</a>
+    </div>
+    <div class="pub-list">
+      {% assign selected_all = site.data.publications | where_exp: "p", "p.selected == true" %}
+      {% assign selected = "" | split: "" %}{% for p in selected_all limit: 6 %}{% assign selected = selected | push: p %}{% endfor %}
+      {% for pub in selected %}
+      <article class="pub-item">
+        <div class="pub-year">{{ pub.year }}</div>
+        <div>
+          <h3 class="pub-title">{% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% elsif pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+          <p class="pub-authors">{% include authors.html authors=pub.authors %}</p>
+          <p class="pub-venue"><span class="pub-journal">{{ pub.journal }}</span>, {{ pub.info }} ({{ pub.year }}) <span class="pub-badges-inline">{% include pub-tag.html pub=pub %}</span>{% if pub.doi %} <a class="pub-doi" href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener">DOI</a>{% elsif pub.url %} <a class="pub-doi" href="{{ pub.url }}" target="_blank" rel="noopener">Link</a>{% endif %}</p>
         </div>
       </article>
       {% endfor %}
     </div>
-    <p class="center" style="margin-top:36px">
-      <a class="pill-btn" href="{{ '/research/' | relative_url }}">{% include t.html en="Explore research" ko="연구 분야 자세히 보기" %} <span class="arrow">→</span></a>
-    </p>
   </div>
 </section>
 
-<section class="section" id="recruitment">
+<section class="section" id="news">
   <div class="wrap">
-    <div class="section-head reveal">
-      <h2 class="section-title">{% include t.html en="Recruitment" ko="모집 안내" %}</h2>
-      <span class="section-note">{% include t.html en="Join Us" ko="함께할 분을 찾습니다" %}</span>
+    <div class="section-head">
+      <h2 class="section-title">{% include t.html en="News" ko="소식" %}</h2>
+      <a class="section-link" href="{{ '/news/' | relative_url }}">{% include t.html en="All news" ko="전체 소식 보기" %}</a>
     </div>
-    <div class="recruit-card reveal">
-      <div class="recruit-cols single">
+    {% include news-feed.html limit=6 %}
+  </div>
+</section>
+
+<section class="section recruit-section" id="recruitment">
+  <div class="wrap">
+    <div class="recruit-grid">
+      <div>
+        <h2 class="section-title">{% include t.html en="Recruitment" ko="모집 안내" %}</h2>
         <div class="recruit-col en">{{ s.recruit_en | markdownify }}</div>
         <div class="recruit-col ko">{{ s.recruit_kr | markdownify }}</div>
       </div>
-      <div class="recruit-foot">
-        <div class="recruit-contact">
-          <span class="label">{% include t.html en="Contact" ko="문의" %}</span>
-          <span class="name"><span class="en">{{ s.professor }}</span><span class="ko">{{ s.professor_ko }}</span></span>
-        </div>
-        <a class="recruit-mail" href="mailto:{{ s.email }}">{{ s.email }} ↗</a>
-      </div>
+      <aside class="recruit-contact">
+        <p class="label">{% include t.html en="Contact" ko="문의" %}</p>
+        <p class="name"><span class="en">{{ s.professor }}</span><span class="ko">{{ s.professor_ko }}</span></p>
+        <p><a class="recruit-mail" href="mailto:{{ s.email }}">{{ s.email }}</a></p>
+        <p class="recruit-links">
+          <a href="{{ '/members/' | relative_url }}">{% include t.html en="Meet our members" ko="구성원 보기" %}</a>
+          <a href="{{ '/contact/' | relative_url }}">{% include t.html en="Contact & location" ko="연락처·오시는 길" %}</a>
+        </p>
+      </aside>
     </div>
-    <p class="center" style="margin-top:36px">
-      <a class="pill-btn" href="{{ '/members/' | relative_url }}">{% include t.html en="Meet our members" ko="구성원 보기" %} <span class="arrow">→</span></a>
-      <a class="pill-btn" href="{{ '/contact/' | relative_url }}" style="margin-left:8px">{% include t.html en="Contact & location" ko="연락처·오시는 길" %} <span class="arrow">→</span></a>
-    </p>
   </div>
 </section>
