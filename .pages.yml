@@ -123,13 +123,13 @@ content:
               - { name: name_en, label: "영문 이름", type: string }
               - { name: name_kr, label: "한글 이름", type: string }
               - { name: role, label: "역할 (예: M.S. Student)", type: string }
-              - { name: period, label: "현재 과정 시작 시기 (예: 2026.03 –)", type: string }
+              - { name: period, label: "현재 과정 기간 (예: 2026.03 – , 끝이 정해졌으면 2026.01 – 2027.02)", type: string }
               - name: history
                 label: "이전 과정 (선택, 예: M.S. / 2024.03 – 2026.02)"
                 type: object
                 list: true
                 fields:
-                  - { name: role, label: "과정 (예: M.S., Undergraduate Intern)", type: string }
+                  - { name: role, label: "과정 (예: M.S., Intern)", type: string }
                   - { name: period, label: "기간 (예: 2024.03 – 2026.02)", type: string }
               - { name: email, label: "이메일", type: string }
               - { name: interests, label: "관심 분야 (· 로 구분)", type: string }

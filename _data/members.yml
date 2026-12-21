@@ -54,6 +54,8 @@ groups:
         name_kr: 서현석
         role: Master's Degree Program
         period: 2024.09 –
+        history:
+          - { role: Intern, period: 2023.10 – 2024.08 }
         email: shs2243@gmail.com
         interests: 3D Nano-Printing · Optical Sensors · SERS · Additive Manufacturing
         photo: Hyeon-Seok Seo.jpg
@@ -63,6 +65,8 @@ groups:
         name_kr: 정명남
         role: Master's Degree Program
         period: 2025.03 –
+        history:
+          - { role: Intern, period: 2024.09 – 2025.02 }
         email: j571@naver.com
         interests: Micro Actuators · MEMS · NEMS
         photo: Meoung-Nam Jeong.jpg
@@ -71,6 +75,8 @@ groups:
         name_kr: 엄성재
         role: Master's Degree Program
         period: 2026.03 –
+        history:
+          - { role: Intern, period: 2024.05 – 2026.02 }
         email: djatjdwo0698@gmail.com
         interests: 3D Nano-Printing · Nano-Optics · Micro Actuators
         photo: Seong-Jae Eom.jpg
@@ -79,6 +85,8 @@ groups:
         name_kr: 정혁
         role: Master's Degree Program
         period: 2026.03 –
+        history:
+          - { role: Intern, period: 2025.05 – 2026.02 }
         email: wjdgur0302@naver.com
         interests: 3D Nano-Printing · Additive Manufacturing
         photo: Hyeok Jeong.jpg
@@ -86,18 +94,13 @@ groups:
         name_kr: 신수연
         role: Master's Degree Program
         period: 2026.03 –
+        history:
+          - { role: Intern, period: 2025.10 – 2026.02 }
         email: yeon4262@naver.com
         interests: 3D Nano-Printing · Nano-Bio Sensors
         photo: Su-Yeon Shin.jpg
   - title: Undergraduate Interns
     members:
-      - name_en: Gyeong-Seo Hong
-        name_kr: 홍경서
-        role: Undergraduate Intern
-        period: 2026.04 –
-        email: rudtj724@gmail.com
-        interests: 3D Nano-Printing
-        photo: Gyeong-Seo Hong.jpg
       - name_en: Jeong-an Kim
         name_kr: 김정안
         role: Undergraduate Intern
@@ -130,14 +133,14 @@ groups:
       - name_en: Soo-Yeon Kwon
         name_kr: 권수연
         role: Undergraduate Intern
-        period: 2026.01 –
+        period: 2026.01 – 2027.02
         email: sunny060704@naver.com
         interests: Colorimetric Sensors · 3D Nano-Printing
         photo: Soo-Yeon Kwon.jpg
       - name_en: Sun-Hwa Lee
         name_kr: 이선화
         role: Undergraduate Intern
-        period: 2026.02 –
+        period: 2026.02 – 2027.02
         email: sunhwa0916123@gmail.com
         interests: Bio Sensors · 3D Nano-Printing
         photo: Sun-Hwa Lee.jpg
@@ -159,6 +162,11 @@ alumni:
     role: M.S.
     period: 2023.03 – 2025.02
     photo: Damun Heo.jpg
+  - name_en: Gyeong-Seo Hong
+    name_kr: 홍경서
+    role: Undergraduate Intern
+    period: 2026.04 – 2026.11
+    photo: Gyeong-Seo Hong.jpg
   - name_en: Jae-Hoon Kim
     name_kr: 김재훈
     role: Undergraduate Intern
@@ -168,10 +176,8 @@ alumni:
     pub_names: ["Jaewon Choi"]
     name_kr: 최재원
     role: Undergraduate Intern
-    period: "2025.02"
     photo: Jae-Won Choi.png
   - name_en: Jae-Min Kim
     pub_names: ["Jaemin Kim"]
     name_kr: 김재민
     role: Undergraduate Intern
-    period: "2025.02"
