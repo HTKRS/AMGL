@@ -72,7 +72,8 @@ permalink: /members/
           {% if p.scholar and p.scholar != "" %}
           <a class="member-scholar" href="{{ p.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
           {% endif %}
-          {% assign since = p.period | remove: "–" | strip %}<p class="member-since"><span class="en">Since {{ since }}</span><span class="ko">{{ since }}부터</span></p>
+          {% assign since = p.period | remove: "–" | strip %}<p class="member-since">{{ since }} – {% include t.html en="Present" ko="현재" %}</p>
+          {% for h in p.history %}<p class="member-since">{% include role.html role=h.role %} {{ h.period }}</p>{% endfor %}
         </div>
       </article>
       {% endfor %}
@@ -89,7 +90,7 @@ permalink: /members/
         {% if a.photo and a.photo != "" %}<img class="alumni-photo" src="{{ '/assets/img/members/' | append: a.photo | relative_url }}" alt="{{ a.name_en }}" loading="lazy">{% else %}<span class="alumni-photo member-avatar">{{ a.name_en | slice: 0 }}</span>{% endif %}
         <span class="alumni-text">
           <span class="member-name"><span class="en">{{ a.name_en }}<span class="kr">{{ a.name_kr }}</span></span><span class="ko">{{ a.name_kr }}<span class="kr">{{ a.name_en }}</span></span></span>
-          <span class="member-since">{{ a.note }}</span>
+          <span class="member-since">{% include role.html role=a.role %} · {{ a.period }}</span>
         </span>
       </li>
       {% endfor %}

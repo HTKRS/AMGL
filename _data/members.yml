@@ -31,8 +31,10 @@ groups:
       - name_en: Sun-Hwa Gu
         pub_names: ["Sunhwa Gu"]
         name_kr: 구선화
-        role: Researcher
+        role: Post-Master's Researcher
         period: 2026.03 –
+        history:
+          - { role: M.S., period: 2024.03 – 2026.02 }
         email: guseons_@naver.com
         interests: Quantum Dots · Optical Sensors · UCNP
         photo: Sun-Hwa Gu.jpg
@@ -149,22 +151,27 @@ groups:
 alumni:
   - name_en: Ye-Won Lee
     name_kr: 이예원
-    note: M.S. (2026.02)
+    role: M.S.
+    period: 2024.03 – 2026.02
     photo: Ye-Won Lee.jpg
   - name_en: Damun Heo
     name_kr: 허다문
-    note: M.S. (2025.02)
+    role: M.S.
+    period: 2023.03 – 2025.02
     photo: Damun Heo.jpg
   - name_en: Jae-Hoon Kim
     name_kr: 김재훈
-    note: Undergraduate Intern (2025.02)
+    role: Undergraduate Intern
+    period: 2024.09 – 2025.02
     photo: Jae-Hoon Kim.jpg
   - name_en: Jae-Won Choi
     pub_names: ["Jaewon Choi"]
     name_kr: 최재원
-    note: Undergraduate Intern (2025.02)
+    role: Undergraduate Intern
+    period: "2025.02"
     photo: Jae-Won Choi.png
   - name_en: Jae-Min Kim
     pub_names: ["Jaemin Kim"]
     name_kr: 김재민
-    note: Undergraduate Intern (2025.02)
+    role: Undergraduate Intern
+    period: "2025.02"
