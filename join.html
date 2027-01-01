@@ -1,39 +1,17 @@
 ---
-layout: default
-title: Join us
-nav: join
+layout: null
 permalink: /join/
+sitemap: false
 ---
-{% assign s = site.data.settings %}
-<div class="wrap">
-  <div class="page-head">
-    <h1 class="page-title">{% include t.html en="Join us" ko="모집 안내" %}</h1>
-    <p class="page-intro">{% include t.html en="We are always happy to hear from prospective students and collaborators." ko="연구실 진학과 공동연구 문의를 언제나 환영합니다." %}</p>
-  </div>
-
-  <div class="section page-body">
-    <div class="recruit-grid">
-      <div>
-        <h2 class="section-title">{% include t.html en="Recruitment" ko="모집 안내" %}</h2>
-        <div class="recruit-col en">{{ s.recruit_en | markdownify }}</div>
-        <div class="recruit-col ko">{{ s.recruit_kr | markdownify }}</div>
-        <div class="hero-cta">
-          <a class="hero-btn primary" href="mailto:{{ s.email }}">{% include t.html en="Email the professor" ko="교수님께 메일 보내기" %}</a>
-          <a class="hero-btn" href="{{ '/research/' | relative_url }}">{% include t.html en="Research" ko="연구 분야" %}</a>
-          <a class="hero-btn" href="{{ '/contact/' | relative_url }}">{% include t.html en="Contact & location" ko="연락처·오시는 길" %}</a>
-        </div>
-      </div>
-      <aside class="recruit-contact">
-        <p class="label">{% include t.html en="Contact" ko="문의" %}</p>
-        <p class="name"><span class="en">{{ s.professor }}</span><span class="ko">{{ s.professor_ko }}</span></p>
-        <p><a class="recruit-mail" href="mailto:{{ s.email }}">{{ s.email }}</a></p>
-        {% if s.phone %}<p class="recruit-phone">{{ s.phone }}</p>{% endif %}
-        <p class="recruit-links">
-          <a href="{{ '/research/' | relative_url }}">{% include t.html en="Our research" ko="연구 분야 보기" %}</a>
-          <a href="{{ '/members/' | relative_url }}">{% include t.html en="Meet our members" ko="구성원 보기" %}</a>
-          <a href="{{ '/contact/' | relative_url }}">{% include t.html en="Contact & location" ko="연락처·오시는 길" %}</a>
-        </p>
-      </aside>
-    </div>
-  </div>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Join us & Contact | AMGL</title>
+<link rel="canonical" href="{{ '/contact/' | absolute_url }}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ '/contact/' | relative_url }}#join">
+<script>location.replace("{{ '/contact/' | relative_url }}#join");</script>
+</head>
+<body><p><a href="{{ '/contact/' | relative_url }}#join">Join us &amp; Contact</a></p></body>
+</html>
