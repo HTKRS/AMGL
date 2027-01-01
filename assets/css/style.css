@@ -455,3 +455,7 @@ html[data-lang="ko"] em { font-style: normal; }
   .contact-row { grid-template-columns: 1fr; }
   .contact-row .label { grid-row: auto; }
 }
+
+/* 모집·연락처 합친 페이지 */
+.recruit-solo{max-width:760px}
+#contact{padding-top:8px}

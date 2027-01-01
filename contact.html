@@ -1,17 +1,33 @@
 ---
 layout: default
-title: Contact
+title: Join us & Contact
 nav: contact
 permalink: /contact/
 ---
 {% assign s = site.data.settings %}
 <div class="wrap">
   <div class="page-head">
-    <h1 class="page-title">{% include t.html en="Contact" ko="연락처" %}</h1>
+    <h1 class="page-title">{% include t.html en="Join us & Contact" ko="모집·연락처" %}</h1>
     <p class="page-intro">{% include t.html en="We are always happy to hear from prospective students and collaborators." ko="연구실 진학과 공동연구 문의를 언제나 환영합니다." %}</p>
   </div>
 
-  <div class="section page-body">
+  <div class="section page-body" id="join">
+    <div class="recruit-solo">
+      <div>
+        <h2 class="section-title">{% include t.html en="Recruitment" ko="모집 안내" %}</h2>
+        <div class="recruit-col en">{{ s.recruit_en | markdownify }}</div>
+        <div class="recruit-col ko">{{ s.recruit_kr | markdownify }}</div>
+        <div class="hero-cta">
+          <a class="hero-btn primary" href="mailto:{{ s.email }}">{% include t.html en="Email the professor" ko="교수님께 메일 보내기" %}</a>
+          <a class="hero-btn" href="{{ '/research/' | relative_url }}">{% include t.html en="Research" ko="연구 분야" %}</a>
+          <a class="hero-btn" href="{{ '/members/' | relative_url }}">{% include t.html en="Members" ko="구성원 보기" %}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section page-body" id="contact">
+    <h2 class="section-title">{% include t.html en="Contact & location" ko="연락처·오시는 길" %}</h2>
     <div class="contact-grid">
       <div class="contact-card">
         <div class="contact-row">

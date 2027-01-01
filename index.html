@@ -15,7 +15,7 @@ hero: true
       <div class="hero-cta">
         <a class="hero-btn primary" href="{{ '/research/' | relative_url }}">{% include t.html en="Research" ko="연구 분야" %}</a>
         <a class="hero-btn" href="{{ '/publications/' | relative_url }}">{% include t.html en="Publications" ko="논문" %}</a>
-        <a class="hero-btn" href="{{ '/join/' | relative_url }}">{% include t.html en="Join us" ko="모집 안내" %}</a>
+        <a class="hero-btn" href="{{ '/contact/' | relative_url }}#join">{% include t.html en="Join us" ko="모집 안내" %}</a>
       </div>
     </div>
     {% if s.hero_image != "" %}
@@ -119,7 +119,7 @@ hero: true
         <h2 class="section-title">{% include t.html en="Recruitment" ko="모집 안내" %}</h2>
         <div class="recruit-col en">{{ s.recruit_en | markdownify }}</div>
         <div class="recruit-col ko">{{ s.recruit_kr | markdownify }}</div>
-        <p class="recruit-more"><a class="section-link" href="{{ '/join/' | relative_url }}">{% include t.html en="More about joining AMGL" ko="모집 안내 자세히 보기" %}</a></p>
+        <p class="recruit-more"><a class="section-link" href="{{ '/contact/' | relative_url }}#join">{% include t.html en="More about joining AMGL" ko="모집 안내 자세히 보기" %}</a></p>
       </div>
       <aside class="recruit-contact">
         <p class="label">{% include t.html en="Contact" ko="문의" %}</p>
