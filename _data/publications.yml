@@ -14,7 +14,7 @@
   selected: true
 - title: "From Zero- to Three-Dimensional Nanomaterial Assemblies: Engineering
     Unconventional Optical Properties"
-  authors: "Shiqi Hu¹, Sunghyun Kwak, Jong-Min Lee, Won-Geun Kim*, Junsuk Rho*"
+  authors: "Shiqi Hu¹, Sunghyun Kwak¹, Jong-Min Lee, Won-Geun Kim*, Junsuk Rho*"
   journal: "Light: Science & Applications"
   impact: "24.0"
   quartile: Q1
@@ -129,6 +129,17 @@
   date: "2026.01"
   type: journal
   selected: true
+- title: Development of Lossy Mode Resonance Optical Fiber Humidity Sensor Using
+    M13 Bacteriophage
+  authors: "Sung Yoon Cho¹, Ji Su Kim, Soyeon Ahn, Min Su Kim, Byeong Kwon Choi, Minjun Kim, Jong-Min Lee, Min Yong Jeon"
+  journal: IEEE Sensors Journal
+  impact: "4.5"
+  info: 25(15), 28442–28449
+  year: 2025
+  doi: 10.1109/JSEN.2025.3582873
+  date: "2025.08"
+  type: journal
+  selected: false
 - title: Recent Advances in Meniscus-Guided High-Resolution Three-Dimensional
     Nanoprinting Technologies
   authors: "Sunhwa Gu¹, Damun Heo¹, Vanna Chrismas Silalahi, Hojae Lee, Jong-Min Lee*"
