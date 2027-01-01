@@ -68,7 +68,9 @@ permalink: /members/
           <h3 class="member-name"><span class="en">{{ p.name_en }}<span class="kr">{{ p.name_kr }}</span></span><span class="ko">{{ p.name_kr }}<span class="kr">{{ p.name_en }}</span></span></h3>
           <p class="member-role">{% include role.html role=p.role %}</p>
           <p class="member-interests">{{ p.interests }}</p>
+          {% if p.email and p.email != "" %}
           <a class="member-email" href="mailto:{{ p.email }}">{{ p.email }}</a>
+          {% endif %}
           {% if p.scholar and p.scholar != "" %}
           <a class="member-scholar" href="{{ p.scholar }}" target="_blank" rel="noopener">Google Scholar</a>
           {% endif %}
