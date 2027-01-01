@@ -17,6 +17,7 @@ professor:
     - M.Sc. in Physics, Chungnam National University (2007 – 2009)
     - B.Sc. in Physics, Astronomy & Space Science, Chungnam National University
       (2003 – 2007)
+# 학생 이메일은 스팸 때문에 공개하지 않습니다(2027-01-01). 서현석 칸의 email은 나중에 연구실 공용 메일로 바꿀 자리입니다.
 groups:
   - title: Researcher
     members:
@@ -24,7 +25,6 @@ groups:
         name_kr: 문준영
         role: Researcher
         period: 2026.09 –
-        email: moonjunyyy@gmail.com
         interests: Computer Vision · Artificial Intelligence
         photo: Jun-Yeong Moon.jpg
         scholar: https://scholar.google.co.kr/citations?user=WAK5QsgAAAAJ&hl=ko&oi=ao
@@ -35,7 +35,6 @@ groups:
         period: 2026.03 –
         history:
           - { role: M.S., period: 2024.03 – 2026.02 }
-        email: guseons_@naver.com
         interests: Quantum Dots · Optical Sensors · UCNP
         photo: Sun-Hwa Gu.jpg
   - title: Visiting Researcher
@@ -44,7 +43,6 @@ groups:
         name_kr: 강채윤
         role: Visiting Researcher
         period: 2026.09 –
-        email: pepe100456@naver.com
         interests: Battery
         photo: Chea-Yun Kang.jpg
   - title: Graduate Students
@@ -67,7 +65,6 @@ groups:
         period: 2025.03 –
         history:
           - { role: Intern, period: 2024.09 – 2025.02 }
-        email: j571@naver.com
         interests: Micro Actuators · MEMS · NEMS
         photo: Meoung-Nam Jeong.jpg
       - name_en: Seong-Jae Eom
@@ -77,7 +74,6 @@ groups:
         period: 2026.03 –
         history:
           - { role: Intern, period: 2024.05 – 2026.02 }
-        email: djatjdwo0698@gmail.com
         interests: 3D Nano-Printing · Nano-Optics · Micro Actuators
         photo: Seong-Jae Eom.jpg
         scholar: https://scholar.google.com/citations?user=1GOmMsAAAAAJ&hl=ko
@@ -87,7 +83,6 @@ groups:
         period: 2026.03 –
         history:
           - { role: Intern, period: 2025.05 – 2026.02 }
-        email: wjdgur0302@naver.com
         interests: 3D Nano-Printing · Additive Manufacturing
         photo: Hyeok Jeong.jpg
       - name_en: Su-Yeon Shin
@@ -96,7 +91,6 @@ groups:
         period: 2026.03 –
         history:
           - { role: Intern, period: 2025.10 – 2026.02 }
-        email: yeon4262@naver.com
         interests: 3D Nano-Printing · Nano-Bio Sensors
         photo: Su-Yeon Shin.jpg
   - title: Undergraduate Interns
@@ -105,28 +99,24 @@ groups:
         name_kr: 김정안
         role: Undergraduate Intern
         period: 2026.07 –
-        email: kimjungan55@gmail.com
         interests: 3D Nano-Printing
         photo: Jeong-an Kim.jpg
       - name_en: Seung-Ju You
         name_kr: 유승주
         role: Undergraduate Intern
         period: 2025.09 –
-        email: useungju00@gmail.com
         interests: Open to anything!
         photo: Seung-Ju You.jpg
       - name_en: Su-Hyeok Choi
         name_kr: 최수혁
         role: Undergraduate Intern
         period: 2025.09 –
-        email: choisuhyeok05@gmail.com
         interests: 3D Nano-Printing · Micro-Needles · Nano-Bio Sensors
         photo: Su-Hyeok Choi.jpg
       - name_en: Min-Ki Choi
         name_kr: 최민기
         role: Undergraduate Intern
         period: 2026.01 –
-        email: mk14@hallym.ac.kr
         interests: Colorimetric Sensors · 3D Nano-Printing · CNT 3D Circuits
         photo: Min-Ki Choi.jpg
         scholar: https://scholar.google.com/citations?user=L2a2UPoAAAAJ&hl=ko
@@ -134,21 +124,18 @@ groups:
         name_kr: 권수연
         role: Undergraduate Intern
         period: 2026.01 – 2027.02
-        email: sunny060704@naver.com
         interests: Colorimetric Sensors · 3D Nano-Printing
         photo: Soo-Yeon Kwon.jpg
       - name_en: Sun-Hwa Lee
         name_kr: 이선화
         role: Undergraduate Intern
         period: 2026.02 – 2027.02
-        email: sunhwa0916123@gmail.com
         interests: Bio Sensors · 3D Nano-Printing
         photo: Sun-Hwa Lee.jpg
       - name_en: Jun-Young Park
         name_kr: 박준영
         role: Undergraduate Intern
         period: 2026.10 –
-        email: applemint3505@gmail.com
         interests: 3D Nano-Printing
         photo: Jun-Young Park.jpg
 alumni:
