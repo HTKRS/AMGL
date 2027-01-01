@@ -21,6 +21,36 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if page.nav == 'home' %}
+  {% assign s = site.data.settings %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ResearchOrganization",
+    "name": {{ s.lab_full | jsonify }},
+    "alternateName": {{ s.lab_short | jsonify }},
+    "url": "https://amg.hallym.ac.kr/",
+    "logo": {{ '/assets/img/og.png' | absolute_url | jsonify }},
+    "description": {{ meta_desc | jsonify }},
+    "parentOrganization": {
+      "@type": "CollegeOrUniversity",
+      "name": {{ s.university | jsonify }}
+    }{% if s.email %},
+    "email": {{ s.email | jsonify }}{% endif %}{% if s.phone %},
+    "telephone": {{ s.phone | jsonify }}{% endif %}{% if s.address_en %},
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": {{ s.address_en | strip_newlines | strip | jsonify }},
+      "addressCountry": "KR"
+    }{% endif %}{% if s.map_lat and s.map_lng %},
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": {{ s.map_lat }},
+      "longitude": {{ s.map_lng }}
+    }{% endif %}
+  }
+  </script>
+  {% endif %}
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="preload" href="{{ '/assets/fonts/PretendardVariable.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
