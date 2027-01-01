@@ -53,4 +53,15 @@ permalink: /research/
       {% endfor %}
     </div>
   </div>
+
+  <section class="page-cta" aria-label="Get in touch">
+    <div>
+      <h2 class="section-title">{% include t.html en="Work with us" ko="함께 연구하기" %}</h2>
+      <p class="page-cta-text">{% include t.html en="Interested in a collaboration, or in joining the lab as a student or researcher?" ko="공동연구를 제안하거나, 학생·연구원으로 연구실에 합류하고 싶으신가요?" %}</p>
+    </div>
+    <div class="hero-cta">
+      <a class="hero-btn primary" href="{{ '/contact/' | relative_url }}">{% include t.html en="Collaboration inquiry" ko="공동연구 문의" %}</a>
+      <a class="hero-btn" href="{{ '/join/' | relative_url }}">{% include t.html en="Join us" ko="모집 안내" %}</a>
+    </div>
+  </section>
 </div>
