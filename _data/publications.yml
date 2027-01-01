@@ -134,10 +134,22 @@
   authors: "Sung Yoon Cho¹, Ji Su Kim, Soyeon Ahn, Min Su Kim, Byeong Kwon Choi, Minjun Kim, Jong-Min Lee, Min Yong Jeon"
   journal: IEEE Sensors Journal
   impact: "4.5"
+  quartile: Q1
+  jcr: "24.7"
   info: 25(15), 28442–28449
   year: 2025
   doi: 10.1109/JSEN.2025.3582873
   date: "2025.08"
+  type: journal
+  selected: false
+- title: Recent advances in femtoliter scale meniscus-guiding self-assembly of
+    nanoparticle clusters for nanophotonics
+  authors: "Won-Geun Kim"
+  journal: "New Physics: Sae Mulli"
+  info: 75(5), 394–405
+  year: 2025
+  doi: 10.3938/npsm.75.394
+  date: "2025.05"
   type: journal
   selected: false
 - title: Recent Advances in Meniscus-Guided High-Resolution Three-Dimensional
@@ -178,6 +190,15 @@
   tag: Front Cover
   type: journal
   selected: true
+- title: Meniscus-Guided 3D Nanoprinting Technology for Quantum Device Assembly
+  authors: "Hyeon-Seok Seo¹, Damun Heo, Jong-Min Lee"
+  journal: Physics and High Technology
+  info: 33(9), 2–7
+  year: 2024
+  doi: 10.3938/phit.33.023
+  date: "2024.09"
+  type: journal
+  selected: false
 - title: Control of vertical gap and statistical distribution in hole-sphere gold
     nanogaps for sensitive and quantitative SERS
   authors: "Samir Adhikari¹, Minjun Kim¹, Jong-Min Lee¹, Chanwoo Hong, Youngsoon Jeong, Jongseo Baek, Ji Hyeon Lee, Sanggil Lee, Jingyu Kim, Ilsun Yoon, Yudong Jang*, Donghan Lee*"
