@@ -199,6 +199,15 @@
   date: "2024.09"
   type: journal
   selected: false
+- title: Meniscus guide-based 3D Nano-Printing Technology
+  authors: "Damun Heo¹, Jong-Min Lee"
+  journal: Vacuum Magazine
+  info: 11(2), 4–7
+  year: 2024
+  doi: 10.5757/vacmac.11.2.4
+  date: "2024.06"
+  type: journal
+  selected: false
 - title: Control of vertical gap and statistical distribution in hole-sphere gold
     nanogaps for sensitive and quantitative SERS
   authors: "Samir Adhikari¹, Minjun Kim¹, Jong-Min Lee¹, Chanwoo Hong, Youngsoon Jeong, Jongseo Baek, Ji Hyeon Lee, Sanggil Lee, Jingyu Kim, Ilsun Yoon, Yudong Jang*, Donghan Lee*"
