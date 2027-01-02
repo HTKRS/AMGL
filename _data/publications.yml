@@ -142,16 +142,6 @@
   date: "2025.08"
   type: journal
   selected: false
-- title: Recent advances in femtoliter scale meniscus-guiding self-assembly of
-    nanoparticle clusters for nanophotonics
-  authors: "Won-Geun Kim"
-  journal: "New Physics: Sae Mulli"
-  info: 75(5), 394–405
-  year: 2025
-  doi: 10.3938/npsm.75.394
-  date: "2025.05"
-  type: journal
-  selected: false
 - title: Recent Advances in Meniscus-Guided High-Resolution Three-Dimensional
     Nanoprinting Technologies
   authors: "Sunhwa Gu¹, Damun Heo¹, Vanna Chrismas Silalahi, Hojae Lee, Jong-Min Lee*"
