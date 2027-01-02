@@ -27,6 +27,9 @@
 {%- endcase -%}
 <div class="news-item nc-{{ cat }} {% if hl %}hl{% endif %}">
   <div class="news-date">{{ ndate }}<span class="news-cat">{% include t.html en=cat_en ko=cat_ko %}</span></div>
+  {%- if kind != "n" and p.thumb -%}{%- assign nthumb = p.thumb -%}{%- elsif kind == "n" and n.thumb -%}{%- assign nthumb = n.thumb -%}{%- else -%}{%- assign nthumb = nil -%}{%- endif %}
+  <div class="news-body{% if nthumb %} has-thumb{% endif %}">
+  {%- if nthumb %}<a class="news-thumb" href="{% if kind != "n" and plink %}{{ plink }}{% elsif n.url %}{{ n.url }}{% else %}#{% endif %}" target="_blank" rel="noopener"><img src="{{ nthumb | relative_url }}" alt="" loading="lazy" width="720" height="360"></a>{% endif %}
   <div class="news-text">
     {%- if kind == "n" -%}
       <span class="en">{{ n.text | markdownify | remove: "<p>" | remove: "</p>" }}</span><span class="ko">{{ n.text_ko | default: n.text | markdownify | remove: "<p>" | remove: "</p>" }}</span>
@@ -57,5 +60,6 @@
       {%- endfor %}
     </ul>
     {%- endif -%}
+  </div>
   </div>
 </div>

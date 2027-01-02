@@ -8,6 +8,7 @@
   info: Published online 2026.10.23
   year: 2026
   doi: 10.1007/s42114-026-02151-5
+  thumb: /assets/img/news/10_1007_s42114-026-02151-5.png
   date: "2026.10"
   accepted: "2026.10.16"
   type: journal
@@ -34,6 +35,7 @@
   info: 35(5), 166–172
   year: 2026
   doi: 10.5757/ASCT.2026.35.5.166
+  thumb: /assets/img/news/10_5757_asct_2026_35_5_166.png
   tag: Main Cover
   date: "2026.09"
   type: journal
@@ -84,6 +86,7 @@
   info: 88, 36–43
   year: 2026
   doi: 10.1016/j.cap.2026.04.017
+  thumb: /assets/img/news/10_1016_j_cap_2026_04_017.png
   date: "2026.04"
   type: journal
   selected: false
@@ -96,6 +99,7 @@
   info: 317, 118075
   year: 2026
   doi: 10.1016/j.synthmet.2026.118075
+  thumb: /assets/img/news/10_1016_j_synthmet_2026_118075.png
   press:
     - source: "한림대학교"
       date: "2026.01.14"
@@ -154,6 +158,7 @@
   info: 25(15), 28442–28449
   year: 2025
   doi: 10.1109/JSEN.2025.3582873
+  thumb: /assets/img/news/10_1109_jsen_2025_3582873.png
   date: "2025.08"
   type: journal
   selected: false
@@ -167,6 +172,7 @@
   info: 34(3), 87–92
   year: 2025
   doi: 10.5757/ASCT.2025.34.3.87
+  thumb: /assets/img/news/10_5757_asct_2025_34_3_87.png
   date: "2025.05"
   type: journal
   selected: false
@@ -178,6 +184,7 @@
   info: 87(2), 236–242
   year: 2025
   doi: 10.1007/s40042-025-01399-2
+  thumb: /assets/img/news/10_1007_s40042-025-01399-2.png
   press:
     - source: "전자신문"
       date: "2025.05.27"
@@ -211,6 +218,7 @@
   info: 33(9), 2–7
   year: 2024
   doi: 10.3938/phit.33.023
+  thumb: /assets/img/news/10_3938_phit_33_023.png
   date: "2024.09"
   type: journal
   selected: false
@@ -220,6 +228,7 @@
   info: 11(2), 4–7
   year: 2024
   url: http://www.kvs.or.kr/file/story/1102/02.pdf
+  thumb: /assets/img/news/vacmag_2024_11_2.png
   date: "2024.06"
   type: journal
   selected: false
