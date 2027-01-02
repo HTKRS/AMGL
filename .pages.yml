@@ -17,6 +17,29 @@ content:
         label: "내용 (영문 권장, **굵게** 마크다운 가능)"
         type: text
         required: true
+      - name: text_ko
+        label: "내용 (국문)"
+        type: text
+      - name: note
+        label: "둘째 줄: 누가 받았는지 (영문, 예: M.S. student Hyeon-Seok Seo received the award. Congratulations!)"
+        type: text
+      - name: note_ko
+        label: "둘째 줄: 누가 받았는지 (국문, 예: 서현석 석사과정생이 수상했습니다. 축하합니다!)"
+        type: text
+      - name: category
+        label: "종류"
+        type: select
+        options:
+          values: [people, award, media, event, news]
+      - name: press
+        label: "관련 기사 (소식 아래에 줄줄이 표시)"
+        type: object
+        list: true
+        fields:
+          - { name: source, label: "매체명", type: string }
+          - { name: date, label: "날짜 (YYYY.MM.DD)", type: string }
+          - { name: title, label: "기사 제목 (원문 그대로)", type: string }
+          - { name: url, label: "기사 주소", type: string }
       - name: highlight
         label: "강조 표시 (논문 게재 등 중요한 소식)"
         type: boolean
@@ -198,6 +221,7 @@ content:
           values: [Oral, Poster, Invited]
       - { name: award, label: "수상 (있을 때만)", type: string }
       - { name: url, label: "링크 (선택)", type: string }
+      - { name: upcoming, label: "예정 (아직 열리지 않은 학회)", type: boolean }
 
   - name: settings
     label: "⚙️ 사이트 설정 (소개문·연락처·모집 안내)"

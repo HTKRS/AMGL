@@ -9,20 +9,89 @@
 #    url / source : 언론 보도 등 외부 기사 링크와 매체명 (선택)
 #    category  : people(인원) / paper(논문) / award(수상) / media(언론) / event(행사) / news(기타)
 # ═══════════════════════════════════════════════════════════════
+- date: "2026.12.29"
+  text: "Grand Prize at the **2026 Station C Government Program Camp** (Hallym University Station C, Wonju)."
+  text_ko: "**2026 Station C 정부지원사업 캠프**(한림대학교 Station C, 원주)에서 **대상**을 받았습니다."
+  note: "M.S. student Hyeon-Seok Seo received the award. Congratulations!"
+  note_ko: "서현석 석사과정생이 수상했습니다. 축하합니다!"
+  category: award
+  highlight: true
+- date: "2026.12.02"
+  text: "Team BioSync won the **Korea Entrepreneurship Society President's Award** (student startup IR) at the 4th Korea University Startup Expo."
+  text_ko: "바이오싱크(BioSync) 팀이 **제4회 대한민국 대학창업대전** 학생창업 IR 부문에서 **한국창업학회장상**을 받았습니다."
+  note: "M.S. students Hyeon-Seok Seo (team lead) and Seong-Jae Eom, together with undergraduate researcher Min-Ki Choi, are on the team. Congratulations!"
+  note_ko: "서현석(대표)·엄성재 석사과정생, 최민기 학부연구생이 팀으로 참여했습니다. 축하합니다!"
+  press:
+    - source: "베리타스알파"
+      date: "2026.12.04"
+      title: "한림대 학생창업팀 대한민국 대학창업대전에서 수상"
+      url: https://www.veritas-a.com/news/articleView.html?idxno=641275
+    - source: "대학저널"
+      date: "2026.12.04"
+      title: "한림대 학생창업팀, 대한민국 대학창업대전에서 수상"
+      url: https://www.dhnews.co.kr/news/view/1065597412866554
+    - source: "강원일보"
+      date: "2026.12.06"
+      title: "한림대 학생창업팀, 대한민국 대학창업대전에서 수상"
+      url: https://www.kwnews.co.kr/article/20261206500393
+  category: award
+  highlight: true
+- date: "2026.11"
+  text: "Team BioSync won the **Excellence Award** (idea planning) at the **2026 GovTech Startup Competition** (MSIT·NIPA)."
+  text_ko: "바이오싱크(BioSync) 팀이 **2026 GovTech 창업경진대회**(과학기술정보통신부·정보통신산업진흥원) 아이디어 기획 분야 **우수상**을 받았습니다."
+  note: "M.S. student Hyeon-Seok Seo (team lead) and visiting researcher Chea-Yun Kang received the award. Congratulations!"
+  note_ko: "서현석 석사과정생(대표)과 강채윤 방문연구원이 수상했습니다. 축하합니다!"
+  press:
+    - source: "스타트업레시피"
+      date: "2026.12.08"
+      title: "[DailyRecipe] 딱 14개만…거브테크 창업경진대회가 주목한 아이디어들"
+      url: https://startuprecipe.co.kr/archives/invest-newsletter/5843983
+  category: award
+  highlight: true
 - date: "2026.10"
   text: "Undergraduate intern Jun-Young Park joined AMGL. Welcome!"
   text_ko: "학부연구생 박준영 학생이 합류했습니다. 환영합니다!"
   category: people
   highlight: false
+- date: "2026.10.27"
+  text: "Team BioSync won the **KNU Startup Innovation Institute Director's Award** at the 2026 Gangwon Startup Venture Program camp (Glocal University 30)."
+  text_ko: "바이오싱크(BioSync) 팀이 **2026 글로컬대학30 강원 구석구석 창업벤처 활성화 프로그램** 창업캠프에서 **KNU창업혁신원장상**을 받았습니다."
+  note: "M.S. student Hyeon-Seok Seo (team lead), visiting researcher Chea-Yun Kang, and M.S. student Seong-Jae Eom are on the team. Congratulations!"
+  note_ko: "서현석 석사과정생(대표), 강채윤 방문연구원, 엄성재 석사과정생이 팀으로 참여했습니다. 축하합니다!"
+  press:
+    - source: "강원도민일보"
+      date: "2026.10.28"
+      title: "'MOMBBAE·바이오싱크' 강원대 창업캠프 우수팀 선정…각 3000만원 지원"
+      url: https://www.kado.net/news/articleView.html?idxno=2081056
+    - source: "전국매일신문"
+      date: "2026.10.28"
+      title: "강원대 KNU창업혁신원, 우수 청년창업 2팀 선정"
+      url: https://www.jeonmae.co.kr/news/articleView.html?idxno=1306162
+  category: award
+  highlight: true
 - date: "2026.09"
   text: "Researcher Jun-Yeong Moon and visiting researcher Chea-Yun Kang joined AMGL. Welcome!"
   text_ko: "문준영 연구원과 강채윤 방문연구원이 합류했습니다. 환영합니다!"
   category: people
   highlight: false
+- date: "2026.08"
+  text: "Team AMG-Needle won the **Excellence Award** (general division) at the **2026 National ICT Smart Device Competition** (MSIT)."
+  text_ko: "AMG-Needle 팀이 **2026년 ICT 스마트 디바이스 전국 공모전**(과학기술정보통신부) 일반부문 **우수상**을 받았습니다."
+  note: "M.S. student Hyeon-Seok Seo received the award together with Chea-Yun Kang. Congratulations!"
+  note_ko: "서현석 석사과정생이 강채윤 대표와 함께 수상했습니다. 축하합니다!"
+  category: award
+  highlight: false
 - date: "2026.07"
   text: "Undergraduate intern Jeong-an Kim joined AMGL. Welcome!"
   text_ko: "학부연구생 김정안 학생이 합류했습니다. 환영합니다!"
   category: people
+  highlight: false
+- date: "2026.06"
+  text: "Grand Prize at the **Hallym University College Startup Competition**."
+  text_ko: "**한림대학교 단과대학 창업경진대회**에서 **대상**을 받았습니다."
+  note: "M.S. student Hyeon-Seok Seo's team (AMG-Needle) received the award. Congratulations!"
+  note_ko: "서현석 석사과정생 팀(AMG-Needle)이 수상했습니다. 축하합니다!"
+  category: award
   highlight: false
 - date: "2026.04"
   text: "Undergraduate intern Gyeong-Seo Hong joined AMGL. Welcome!"
@@ -44,6 +113,13 @@
   text_ko: "학부연구생 이선화 학생이 합류했습니다. 환영합니다!"
   category: people
   highlight: false
+- date: "2026.02"
+  text: "Student Travel Grant at **IWAM 2026** (International Workshop on Advanced Materials, Ras Al Khaimah, UAE)."
+  text_ko: "**IWAM 2026**(International Workshop on Advanced Materials, UAE 라스알카이마)에서 **학생 Travel Grant**를 받았습니다."
+  note: "M.S. student Hyeon-Seok Seo received the grant. Congratulations!"
+  note_ko: "서현석 석사과정생이 받았습니다. 축하합니다!"
+  category: award
+  highlight: false
 - date: "2026.01"
   text: "Undergraduate interns Min-Ki Choi and Soo-Yeon Kwon joined AMGL. Welcome!"
   text_ko: "학부연구생 최민기, 권수연 학생이 합류했습니다. 환영합니다!"
@@ -59,19 +135,31 @@
   text_ko: "학부연구생 유승주, 최수혁 학생이 합류했습니다. 환영합니다!"
   category: people
   highlight: false
-- date: "2025.09.09"
-  text: "한림대 반도체·디스플레이스쿨, 한국진공학회 학부생 포스터 발표대회 입상"
-  text_ko: "한림대 반도체·디스플레이스쿨, 한국진공학회 학부생 포스터 발표대회 입상"
-  url: http://www.enewstoday.co.kr/news/articleView.html?idxno=2326678
-  source: "이뉴스투데이"
-  category: media
-  highlight: false
 - date: "2025.09.08"
   text: "한림대, '2025년도 석사과정생 연구장려금 지원사업' 신규과제 잇따라 선정"
   text_ko: "한림대, '2025년도 석사과정생 연구장려금 지원사업' 신규과제 잇따라 선정"
+  note: "M.S. student Myeong-Nam Jeong was selected for the 2025 NRF Master's Research Grant. Congratulations!"
+  note_ko: "정명남 석사과정생이 2025년도 석사과정생 연구장려금 지원사업에 선정됐습니다. 축하합니다!"
   url: https://news.unn.net/news/articleView.html?idxno=583549
   source: "한국대학신문"
+  press:
+    - source: "한림대학교 대학원"
+      date: "2025.09.12"
+      title: "정명남 석사과정생, '2025년도 석사과정생 연구장려금 지원사업' 신규과제 선정"
+      url: https://grad.hallym.ac.kr/bbs/grad/293/374677/artclView.do
   category: media
+  highlight: false
+- date: "2025.08"
+  text: "Award at the Undergraduate Poster Competition, **69th Korean Vacuum Society Summer Meeting** (Jeju)."
+  text_ko: "**한국진공학회 제69회 하계정기학술대회**(제주) 학부생 포스터 발표대회에서 입상했습니다."
+  note: "Undergraduate researcher Seong-Jae Eom and Ki-Hoon Sung received the awards. Congratulations!"
+  note_ko: "엄성재 학부연구생과 성기훈 학생이 입상했습니다. 축하합니다!"
+  press:
+    - source: "이뉴스투데이"
+      date: "2025.09.09"
+      title: "한림대 반도체·디스플레이스쿨, 한국진공학회 학부생 포스터 발표대회 입상"
+      url: http://www.enewstoday.co.kr/news/articleView.html?idxno=2326678
+  category: award
   highlight: false
 - date: "2025.05"
   text: "Undergraduate intern Hyeok Jeong joined AMGL. Welcome!"
@@ -88,6 +176,18 @@
   text_ko: "허다문 학생이 **석사 학위**를 받았습니다. 축하합니다!"
   category: people
   highlight: false
+- date: "2024.11.29"
+  text: "Encouragement Award at the **2024 National Student Competition on Environmental Problems** (Korean Environmental Sciences Society)."
+  text_ko: "**2024 전국 대학생 환경문제 개선 경연대회**(한국환경과학회)에서 **장려상**을 받았습니다."
+  note: "Undergraduate researchers Jae-Hoon Kim, Myeong-Nam Jeong, Seong-Jae Eom, and Jae-Won Choi, with Jae-O Ahn, received the award. Congratulations!"
+  note_ko: "김재훈·정명남·엄성재·최재원 학부연구생과 안재오 학생이 수상했습니다. 축하합니다!"
+  press:
+    - source: "강원신문"
+      date: "2024.12.18"
+      title: "한림대 반도체·디스플레이스쿨 학생들, '대학생 경연대회' 수상 쾌거"
+      url: https://www.gwnews.org/news/articleView.html?idxno=251003
+  category: award
+  highlight: false
 - date: "2024.09"
   text: "Undergraduate intern Hyeon-Seok Seo continued on to the **M.S. program** at AMGL. Congratulations!"
   text_ko: "학부연구생 서현석 학생이 AMGL **석사과정**으로 진학했습니다. 축하합니다!"
@@ -98,14 +198,26 @@
   text_ko: "학부연구생 정명남, 김재훈 학생이 합류했습니다. 환영합니다!"
   category: people
   highlight: false
+- date: "2024.08"
+  text: "**3rd Undergraduate Excellent Poster Award**, 67th Korean Vacuum Society Summer Meeting."
+  text_ko: "**한국진공학회 제67회 하계정기학술대회**에서 **제3회 학부생 으뜸포스터 발표상**을 받았습니다."
+  note: "Undergraduate researcher Hyeon-Seok Seo received the award. Congratulations!"
+  note_ko: "서현석 학부연구생이 수상했습니다. 축하합니다!"
+  press:
+    - source: "전자신문"
+      date: "2024.09.05"
+      title: "한림대 서현석 학생, 한국진공학회 포스터 우수발표상 수상"
+      url: https://www.etnews.com/20240905000156
+  category: award
+  highlight: false
 - date: "2024.05"
   text: "Undergraduate intern Seong-Jae Eom joined AMGL. Welcome!"
   text_ko: "학부연구생 엄성재 학생이 합류했습니다. 환영합니다!"
   category: people
   highlight: false
 - date: "2024.03"
-  text: "M.S. students Ye-Won Lee and Sun-Hwa Gu joined AMGL. Welcome!"
-  text_ko: "석사과정 이예원, 구선화 학생이 합류했습니다. 환영합니다!"
+  text: "Undergraduate interns Ye-Won Lee and Sun-Hwa Gu continued on to the **M.S. program** at AMGL. Congratulations!"
+  text_ko: "학부연구생 이예원·구선화 학생이 AMGL **석사과정**으로 진학했습니다. 축하합니다!"
   category: people
   highlight: false
 - date: "2023.10"
@@ -116,6 +228,8 @@
 - date: "2023.06.22"
   text: "한림대 반도체·디스플레이 스쿨 교수팀 정부 지원사업 선정"
   text_ko: "한림대 반도체·디스플레이 스쿨 교수팀 정부 지원사업 선정"
+  note: "Prof. Jong-Min Lee's team (3D Nanoprinting-based Quantum Device Assembly) was selected for the MSIT Basic Research Laboratory program."
+  note_ko: "이종민 교수 연구팀(3D 나노프린팅 기반 양자소자 어셈블리 기초연구실)이 과기정통부 기초연구실지원사업에 선정됐습니다."
   url: https://www.kado.net/news/articleView.html?idxno=1189778
   source: "강원도민일보"
   category: media
