@@ -68,5 +68,5 @@
   {%- if nc > 1 -%}{%- assign ce = "co-authors" -%}{%- else -%}{%- assign ce = "a co-author" -%}{%- endif -%}
   {%- capture fen -%}{%- for x in f_en -%}{%- unless forloop.first -%}{%- if forloop.last %} and {% else %}, {% endif -%}{%- endunless -%}{{ x }}{%- endfor -%}{%- endcapture -%}
   {%- capture cen -%}{%- for x in c_en -%}{%- unless forloop.first -%}{%- if forloop.last %} and {% else %}, {% endif -%}{%- endunless -%}{{ x }}{%- endfor -%}{%- endcapture -%}
-  <span class="en news-contrib"> {% if nf > 0 %}{{ fen }} took part as {{ fe }}{% if nc > 0 %}, and {{ cen }} as {{ ce }}{% endif %}{% else %}{{ cen }} took part as {{ ce }}{% endif %}. Congratulations!</span><span class="ko news-contrib"> {% if nf > 0 %}{{ f_ko | join: ", " }}{{ fj }} {{ fk }}로{% if nc > 0 %}, {{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %}{% else %}{{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %} 참여했습니다. 축하합니다!</span>
+  <span class="en news-contrib"><br>{% if nf > 0 %}{{ fen }} took part as {{ fe }}{% if nc > 0 %}, and {{ cen }} as {{ ce }}{% endif %}{% else %}{{ cen }} took part as {{ ce }}{% endif %}. Congratulations!</span><span class="ko news-contrib"><br>{% if nf > 0 %}{{ f_ko | join: ", " }}{{ fj }} {{ fk }}로{% if nc > 0 %}, {{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %}{% else %}{{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %} 참여했습니다. 축하합니다!</span>
 {%- endif -%}
