@@ -28,6 +28,7 @@
     Printed Free-Standing Micropillars
   authors: "Hyeok Jeong¹, Ji-Houn Ahn, Soo-Young Bae, Seong-Jae Eom, Hyeon-Seok Seo, Min-Ki Choi, Jae-Hoon Park, Won-Geun Kim*, Jong-Min Lee*"
   journal: Applied Science and Convergence Technology
+  sci: false  # ESCI·Scopus (SCIE 아님): 소식의 「첫 SCI 제1저자」 계산에서 뺌
   impact: "1.3"
   quartile: Q4
   info: 35(5), 166–172
@@ -160,6 +161,7 @@
     Nanoprinting Technologies
   authors: "Sunhwa Gu¹, Damun Heo¹, Vanna Chrismas Silalahi, Hojae Lee, Jong-Min Lee*"
   journal: Applied Science and Convergence Technology
+  sci: false  # ESCI·Scopus (SCIE 아님): 소식의 「첫 SCI 제1저자」 계산에서 뺌
   impact: "1.3"
   quartile: Q4
   info: 34(3), 87–92
