@@ -15,7 +15,7 @@
 {%- for g in site.data.members.groups -%}{%- for m in g.members -%}{%- assign people = people | push: m -%}{%- endfor -%}{%- endfor -%}
 {%- for m in site.data.members.alumni -%}{%- assign people = people | push: m -%}{%- endfor -%}
 {%- assign f_ko = "" | split: "" -%}{%- assign f_en = "" | split: "" -%}
-{%- assign c_ko = "" | split: "" -%}{%- assign c_en = "" | split: "" -%}{%- assign fj = "이" -%}{%- assign cj = "이" -%}
+{%- assign g1k = "" | split: "" -%}{%- assign g1e = g1k -%}{%- assign g2k = g1k -%}{%- assign g2e = g1k -%}{%- assign g3k = g1k -%}{%- assign g3e = g1k -%}{%- assign c_ko = "" | split: "" -%}{%- assign c_en = "" | split: "" -%}{%- assign fj = "이" -%}{%- assign cj = "이" -%}
 {%- for a in aus -%}
   {%- assign nm = a | remove: "¹" | remove: "*" | strip -%}
   {%- assign hit = nil -%}
@@ -52,6 +52,38 @@
       {%- when "alumni" -%}{%- assign rk = "석사" -%}{%- assign re = "M.S." -%}
       {%- else -%}{%- assign rk = "연구원" -%}{%- assign re = "researcher" -%}
     {%- endcase -%}
+    {%- comment -%} 이정표: 이 학생의 첫 논문 / 첫 제1저자 논문 / 첫 SCI 제1저자 논문인지 (SCI = impact 있고 sci: false 아님) {%- endcomment -%}
+    {%- assign myfa = false -%}{%- if a contains "¹" or nfirst == 0 and forloop.first -%}{%- assign myfa = true -%}{%- endif -%}
+    {%- if include.kind == "p" or include.pub.date == nil -%}
+      {%- assign xd = include.pub.date | default: include.pub.year | append: "" -%}
+      {%- assign xsci = false -%}{%- if include.pub.impact and include.pub.sci != false -%}{%- assign xsci = true -%}{%- endif -%}
+      {%- assign pany = false -%}{%- assign pfa = false -%}{%- assign pscifa = false -%}{%- assign passed = false -%}
+      {%- for q in site.data.publications -%}
+        {%- if q.title == include.pub.title -%}{%- assign passed = true -%}{%- continue -%}{%- endif -%}
+        {%- if q.type != "journal" -%}{%- continue -%}{%- endif -%}
+        {%- assign qd = q.date | default: q.year | append: "" -%}
+        {%- assign older = false -%}{%- if qd < xd -%}{%- assign older = true -%}{%- elsif qd == xd and passed -%}{%- assign older = true -%}{%- endif -%}
+        {%- unless older -%}{%- continue -%}{%- endunless -%}
+        {%- assign qas = q.authors | split: ", " -%}
+        {%- assign qnf = false -%}{%- if q.authors contains "¹" -%}{%- assign qnf = true -%}{%- endif -%}
+        {%- for qa in qas -%}
+          {%- assign qn = qa | remove: "¹" | remove: "*" | strip -%}
+          {%- if qn == hit.name_en or hit.pub_names contains qn -%}
+            {%- assign pany = true -%}
+            {%- assign qfa = false -%}{%- if qa contains "¹" -%}{%- assign qfa = true -%}{%- elsif qnf == false and forloop.first -%}{%- assign qfa = true -%}{%- endif -%}
+            {%- if qfa -%}{%- assign pfa = true -%}{%- if q.impact and q.sci != false -%}{%- assign pscifa = true -%}{%- endif -%}{%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endfor -%}
+      {%- assign mk = "" -%}
+      {%- if myfa and xsci and pscifa == false -%}{%- assign mk = "첫 SCI 제1저자 논문" -%}{%- assign me = "first SCI first-author paper" -%}
+      {%- elsif myfa and pfa == false -%}{%- assign mk = "첫 제1저자 논문" -%}{%- assign me = "first first-author paper" -%}
+      {%- elsif pany == false -%}{%- assign mk = "첫 논문" -%}{%- assign me = "first paper" -%}{%- endif -%}
+      {%- capture mko -%}{{ hit.name_kr }} {{ rk }}{%- endcapture -%}{%- capture men -%}{{ hit.name_en }} ({{ re }}){%- endcapture -%}
+      {%- if mk == "첫 SCI 제1저자 논문" -%}{%- assign g1k = g1k | push: mko -%}{%- assign g1e = g1e | push: men -%}
+      {%- elsif mk == "첫 제1저자 논문" -%}{%- assign g2k = g2k | push: mko -%}{%- assign g2e = g2e | push: men -%}
+      {%- elsif mk == "첫 논문" -%}{%- assign g3k = g3k | push: mko -%}{%- assign g3e = g3e | push: men -%}{%- endif -%}
+    {%- endif -%}
     {%- capture one_ko -%}{{ hit.name_kr }} {{ rk }}{%- endcapture -%}
     {%- capture one_en -%}{{ hit.name_en }} ({{ re }}){%- endcapture -%}
     {%- if a contains "¹" or nfirst == 0 and forloop.first -%}
@@ -61,6 +93,18 @@
     {%- endif -%}
   {%- endif -%}
 {%- endfor -%}
+{%- assign ms_ko = "" | split: "" -%}{%- assign ms_en = ms_ko -%}
+{%- assign labs_k = "첫 SCI 제1저자 논문|첫 제1저자 논문|첫 논문" | split: "|" -%}
+{%- assign labs_e = "first SCI paper as first author|first paper as first author|first paper" | split: "|" -%}
+{%- for gi in (1..3) -%}
+  {%- if gi == 1 -%}{%- assign gk = g1k -%}{%- assign ge = g1e -%}{%- elsif gi == 2 -%}{%- assign gk = g2k -%}{%- assign ge = g2e -%}{%- else -%}{%- assign gk = g3k -%}{%- assign ge = g3e -%}{%- endif -%}
+  {%- if gk.size > 0 -%}
+    {%- assign li = gi | minus: 1 -%}
+    {%- capture pk -%}{{ gk | join: ", " }}의 {{ labs_k[li] }}{%- endcapture -%}
+    {%- capture pe -%}{%- if ge.size == 1 -%}{{ ge[0] }} on this {{ labs_e[li] }}{%- else -%}{%- for x in ge -%}{%- unless forloop.first -%}{%- if forloop.last -%}{% if ge.size > 2 %},{% endif %} and {% else %}, {% endif -%}{%- endunless -%}{{ x }}{%- endfor -%}, each on a {{ labs_e[li] }}{%- endif -%}{%- endcapture -%}
+    {%- assign ms_ko = ms_ko | push: pk -%}{%- assign ms_en = ms_en | push: pe -%}
+  {%- endif -%}
+{%- endfor -%}
 {%- assign nf = f_ko | size -%}{%- assign nc = c_ko | size -%}
 {%- if nf > 0 or nc > 0 -%}
   {%- if nfirst > 1 -%}{%- assign fk = "공동 제1저자" -%}{%- if nf > 1 -%}{%- assign fe = "co-first authors" -%}{%- else -%}{%- assign fe = "a co-first author" -%}{%- endif -%}
@@ -68,5 +112,5 @@
   {%- if nc > 1 -%}{%- assign ce = "co-authors" -%}{%- else -%}{%- assign ce = "a co-author" -%}{%- endif -%}
   {%- capture fen -%}{%- for x in f_en -%}{%- unless forloop.first -%}{%- if forloop.last %} and {% else %}, {% endif -%}{%- endunless -%}{{ x }}{%- endfor -%}{%- endcapture -%}
   {%- capture cen -%}{%- for x in c_en -%}{%- unless forloop.first -%}{%- if forloop.last %} and {% else %}, {% endif -%}{%- endunless -%}{{ x }}{%- endfor -%}{%- endcapture -%}
-  <span class="en news-contrib"><br>{% if nf > 0 %}{{ fen }} took part as {{ fe }}{% if nc > 0 %}, and {{ cen }} as {{ ce }}{% endif %}{% else %}{{ cen }} took part as {{ ce }}{% endif %}. Congratulations!</span><span class="ko news-contrib"><br>{% if nf > 0 %}{{ f_ko | join: ", " }}{{ fj }} {{ fk }}로{% if nc > 0 %}, {{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %}{% else %}{{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %} 참여했습니다. 축하합니다!</span>
+  <span class="en news-contrib"><br>{% if nf > 0 %}{{ fen }} took part as {{ fe }}{% if nc > 0 %}, and {{ cen }} as {{ ce }}{% endif %}{% else %}{{ cen }} took part as {{ ce }}{% endif %}. {% if ms_en.size > 0 %}Congratulations to {% for x in ms_en %}{% unless forloop.first %}{% if forloop.last %}, and to {% else %}, to {% endif %}{% endunless %}{{ x }}{% endfor %}!{% else %}Congratulations!{% endif %}</span><span class="ko news-contrib"><br>{% if nf > 0 %}{{ f_ko | join: ", " }}{{ fj }} {{ fk }}로{% if nc > 0 %}, {{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %}{% else %}{{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %} 참여했습니다. {% if ms_ko.size > 0 %}{{ ms_ko | join: ", " }} 게재를 축하합니다!{% else %}축하합니다!{% endif %}</span>
 {%- endif -%}
