@@ -459,3 +459,11 @@ html[data-lang="ko"] em { font-style: normal; }
 /* 모집·연락처 합친 페이지 */
 .recruit-solo{max-width:760px}
 #contact{padding-top:8px}
+
+/* 논문 소식 아래 언론 보도 목록 */
+.news-press { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; font-size: 14px; color: var(--text-soft); }
+.news-press li { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.news-press .np-src { font-weight: 650; color: var(--text); }
+.news-press .np-date { font-variant-numeric: tabular-nums; }
+.news-press a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.news-contrib { display: inline; }

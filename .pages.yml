@@ -85,6 +85,15 @@ content:
             - value: patent
               label: "특허 (Patent)"
         default: journal
+      - name: press
+        label: "언론 보도 (소식 페이지의 논문 게재 소식 아래에 줄줄이 표시)"
+        type: object
+        list: true
+        fields:
+          - { name: source, label: "매체명", type: string }
+          - { name: date, label: "날짜 (YYYY.MM.DD)", type: string }
+          - { name: title, label: "기사 제목 (원문 그대로)", type: string }
+          - { name: url, label: "기사 주소", type: string }
       - name: selected
         label: "홈 화면 Selected Publications 에 표시"
         type: boolean
