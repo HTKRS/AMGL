@@ -4,7 +4,7 @@
   - 저자 중 members.yml(현재 멤버+졸업생)에 있는 학생만 찾음(교수님·외부 저자는 제외)
   - 이름 뒤 ¹ = 제1저자(¹가 둘 이상이면 공동 제1저자). ¹가 하나도 없으면 첫 저자를 제1저자로 봄
   - 신분은 소식 날짜 기준: role/period와 history에서 그 날짜가 들어가는 기간의 역할을 씀.
-    기간이 끝난 뒤의 날짜면 석사는 "석사 졸업생", 그 밖은 마지막 역할, 기간 정보가 아예 없으면 role 그대로.
+    기간이 끝난 뒤의 날짜면 석사는 "석사"(조사는 "가"), 그 밖은 마지막 역할, 기간 정보가 아예 없으면 role 그대로.
   - 연구실 학생이 없으면 아무것도 출력하지 않음
 {%- endcomment -%}
 {%- assign d = include.date | slice: 0, 7 -%}
@@ -15,7 +15,7 @@
 {%- for g in site.data.members.groups -%}{%- for m in g.members -%}{%- assign people = people | push: m -%}{%- endfor -%}{%- endfor -%}
 {%- for m in site.data.members.alumni -%}{%- assign people = people | push: m -%}{%- endfor -%}
 {%- assign f_ko = "" | split: "" -%}{%- assign f_en = "" | split: "" -%}
-{%- assign c_ko = "" | split: "" -%}{%- assign c_en = "" | split: "" -%}
+{%- assign c_ko = "" | split: "" -%}{%- assign c_en = "" | split: "" -%}{%- assign fj = "이" -%}{%- assign cj = "이" -%}
 {%- for a in aus -%}
   {%- assign nm = a | remove: "¹" | remove: "*" | strip -%}
   {%- assign hit = nil -%}
@@ -49,15 +49,15 @@
       {%- when "Master's Degree Program", "M.S." -%}{%- assign rk = "석사과정생" -%}{%- assign re = "M.S. student" -%}
       {%- when "Ph.D.", "Doctoral Degree Program" -%}{%- assign rk = "박사과정생" -%}{%- assign re = "Ph.D. student" -%}
       {%- when "Visiting Researcher" -%}{%- assign rk = "방문연구원" -%}{%- assign re = "visiting researcher" -%}
-      {%- when "alumni" -%}{%- assign rk = "석사 졸업생" -%}{%- assign re = "M.S. graduate" -%}
+      {%- when "alumni" -%}{%- assign rk = "석사" -%}{%- assign re = "M.S." -%}
       {%- else -%}{%- assign rk = "연구원" -%}{%- assign re = "researcher" -%}
     {%- endcase -%}
     {%- capture one_ko -%}{{ hit.name_kr }} {{ rk }}{%- endcapture -%}
     {%- capture one_en -%}{{ hit.name_en }} ({{ re }}){%- endcapture -%}
     {%- if a contains "¹" or nfirst == 0 and forloop.first -%}
-      {%- assign f_ko = f_ko | push: one_ko -%}{%- assign f_en = f_en | push: one_en -%}
+      {%- assign f_ko = f_ko | push: one_ko -%}{%- assign f_en = f_en | push: one_en -%}{%- if rk == "석사" -%}{%- assign fj = "가" -%}{%- else -%}{%- assign fj = "이" -%}{%- endif -%}
     {%- else -%}
-      {%- assign c_ko = c_ko | push: one_ko -%}{%- assign c_en = c_en | push: one_en -%}
+      {%- assign c_ko = c_ko | push: one_ko -%}{%- assign c_en = c_en | push: one_en -%}{%- if rk == "석사" -%}{%- assign cj = "가" -%}{%- else -%}{%- assign cj = "이" -%}{%- endif -%}
     {%- endif -%}
   {%- endif -%}
 {%- endfor -%}
@@ -68,5 +68,5 @@
   {%- if nc > 1 -%}{%- assign ce = "co-authors" -%}{%- else -%}{%- assign ce = "a co-author" -%}{%- endif -%}
   {%- capture fen -%}{%- for x in f_en -%}{%- unless forloop.first -%}{%- if forloop.last %} and {% else %}, {% endif -%}{%- endunless -%}{{ x }}{%- endfor -%}{%- endcapture -%}
   {%- capture cen -%}{%- for x in c_en -%}{%- unless forloop.first -%}{%- if forloop.last %} and {% else %}, {% endif -%}{%- endunless -%}{{ x }}{%- endfor -%}{%- endcapture -%}
-  <span class="en news-contrib"> {% if nf > 0 %}{{ fen }} took part as {{ fe }}{% if nc > 0 %}, and {{ cen }} as {{ ce }}{% endif %}{% else %}{{ cen }} took part as {{ ce }}{% endif %}. Congratulations!</span><span class="ko news-contrib"> {% if nf > 0 %}{{ f_ko | join: ", " }}이 {{ fk }}로{% if nc > 0 %}, {{ c_ko | join: ", " }}이 공동저자로{% endif %}{% else %}{{ c_ko | join: ", " }}이 공동저자로{% endif %} 참여했습니다. 축하합니다!</span>
+  <span class="en news-contrib"> {% if nf > 0 %}{{ fen }} took part as {{ fe }}{% if nc > 0 %}, and {{ cen }} as {{ ce }}{% endif %}{% else %}{{ cen }} took part as {{ ce }}{% endif %}. Congratulations!</span><span class="ko news-contrib"> {% if nf > 0 %}{{ f_ko | join: ", " }}{{ fj }} {{ fk }}로{% if nc > 0 %}, {{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %}{% else %}{{ c_ko | join: ", " }}{{ cj }} 공동저자로{% endif %} 참여했습니다. 축하합니다!</span>
 {%- endif -%}
