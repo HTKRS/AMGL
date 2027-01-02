@@ -35,6 +35,7 @@ groups:
         period: 2026.03 –
         history:
           - { role: M.S., period: 2024.03 – 2026.02 }
+          - { role: Undergraduate Intern, period: 2023 – 2024.02 }
         interests: Quantum Dots · Optical Sensors · UCNP
         photo: Sun-Hwa Gu.jpg
   - title: Visiting Researcher
@@ -143,6 +144,8 @@ alumni:
     name_kr: 이예원
     role: M.S.
     period: 2024.03 – 2026.02
+    history:
+      - { role: Undergraduate Intern, period: 2023 – 2024.02 }
     photo: Ye-Won Lee.jpg
   - name_en: Damun Heo
     name_kr: 허다문

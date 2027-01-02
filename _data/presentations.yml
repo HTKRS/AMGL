@@ -11,5 +11,173 @@
 #    kind: Poster          # Oral / Poster / Invited
 #    award: ""             # 수상 시 (예: Best Poster Award)
 #    url: ""               # 초록·프로그램 링크 (선택)
+#    upcoming: true        # 아직 열리지 않은 학회면 "예정" 표시
 # ═══════════════════════════════════════════════════════════════
-[]
+- date: '2027.03'
+  conference: IWAM 2027 (International Workshop on Advanced Materials)
+  place: Ras Al Khaimah, UAE
+  kind: Poster
+  upcoming: true
+  title: Sub-milliwatt plasmonic-enhanced selective laser sintering (PE-SLS) of meniscus-guided 3D gold nanoparticle architectures for laser-programmable interconnects
+  authors: Hyeon-Seok Seo¹, Vasanthan Devaraj, Minjun Kim, Seong-Jae Eom, Thomas Zentgraf, Jong-Min Lee*
+- date: '2027.02'
+  conference: 한국진공학회 제72회 동계정기학술대회 (72nd KVS Winter Meeting)
+  place: Korea
+  kind: Oral
+  upcoming: true
+  title: 콜로이드 금 나노입자 기반 메니스커스 유도 프린팅의 공정 변수별 구조물 특성 분석
+  authors: Hyeon-Seok Seo¹
+- date: '2026.09'
+  conference: E-MRS 2026 Fall Meeting
+  place: Warsaw, Poland
+  kind: Poster
+  title: Plasmonic Enhanced–Selective Laser Sintering of Meniscus-Guided 3D Gold Nanoparticle Architectures for Optically Programmable Conductance Modulation
+  authors: Hyeon-Seok Seo¹, Vasanthan Devaraj, Minjun Kim, Seong-Jae Eom, Myeong-Nam Jeong, Hyeok Jeong, Min-Ki Choi, Min Young Jeon, Thomas Zentgraf, Jong-Min Lee*
+- date: '2026.08'
+  conference: ISFM 2026 (International Symposium on Functional Materials)
+  place: Indonesia
+  kind: Poster
+  title: Statistically Averaged Many-Body Plasmonic Nanoclusters for Reproducible Wafer-Scale SERS Platforms
+  authors: Jong-Min Lee*, Hyeon-Seok Seo, Seong-Jae Eom, Minjun Kim, Donghan Lee
+- date: '2026.07'
+  conference: ISPSA 2026 (22nd International Symposium on the Physics of Semiconductors and Applications)
+  place: Jeju, Korea
+  kind: Poster
+  title: Localized Laser Sintering of Multi-Scale AuNP Freeform Structures Fabricated via Meniscus-Guided 3D Printing for Damage-Free Integration on Flexible Substrates
+  authors: Hyeon-Seok Seo¹, Seong-Jae Eom, Jong-Min Lee*
+- date: '2026.06'
+  conference: HIRC 2026 (Humanoid Olfactory Display International Research Conference)
+  place: Busan, Korea
+  kind: Poster
+  title: Localized Laser Sintering of Multi-Scale AuNP Freeform Structures Fabricated via Meniscus-Guided 3D Printing for Damage-Free Integration on Flexible Substrates
+  authors: Hyeon-Seok Seo¹, Seong-Jae Eom, Hyeok Jeong, Jong-Min Lee*
+- date: '2026.06'
+  conference: HIRC 2026 (Humanoid Olfactory Display International Research Conference)
+  place: Busan, Korea
+  kind: Poster
+  title: Fabrication of humidity-responsive microactuators via meniscus-guided 3D printing
+  authors: Seong-Jae Eom¹, Sunghyun Kwak, Hyeon-Seok Seo, Won-Geun Kim, Jong-Min Lee*
+- date: '2026.04'
+  conference: 2026 한국물리학회 봄 학술논문발표회 (KPS Spring Meeting)
+  place: Daejeon, Korea
+  kind: Oral
+  title: 메니스커스 유도 3D 프린팅과 플라즈몬 광열 효과를 이용한 나노스케일 금속 구조물의 선택적 레이저 소결
+  authors: Hyeon-Seok Seo¹, Jong-Min Lee*
+- date: '2026.04'
+  conference: 2026 한국물리학회 봄 학술논문발표회 (KPS Spring Meeting)
+  place: Daejeon, Korea
+  kind: Oral
+  title: 원스텝 메니스커스-유도 기반 3차원 프린팅을 이용한 금 나노입자 마이크로 기둥의 습도-구동 팽창과 운동학적 응답
+  authors: Seong-Jae Eom¹, Jong-Min Lee*
+- date: '2026.02'
+  conference: 한국진공학회 제70회 동계정기학술대회 (70th KVS Winter Meeting)
+  place: Korea
+  kind: Oral
+  title: 'Development of Plasmonic-Enhanced Selective Laser Sintering (PE-SLS) Process: 3D Nano Printing-Based Gold Nanostructure Fabrication'
+  authors: Hyeon-Seok Seo¹
+- date: '2026.02'
+  conference: IWAM 2026 (International Workshop on Advanced Materials)
+  place: Ras Al Khaimah, UAE
+  kind: Poster
+  award: Travel Grant
+  title: Plasmonic-Enhanced Selective Laser Sintering (PE-SLS) via 3D Nanoprinting for Next-Generation Semiconductor Packaging
+  authors: Hyeon-Seok Seo¹, Jong-Min Lee*
+- date: '2025.08'
+  conference: IFFM 2025 / 한국진공학회 제69회 하계정기학술대회 (69th KVS Summer Meeting)
+  place: Jeju, Korea
+  kind: Oral
+  title: Nanoscale Surface Remodeling of Architected 3D Free-Standing Gold Microstructures via Thermal Processing
+  authors: Hyeon-Seok Seo¹
+- date: '2025.08'
+  conference: 한국진공학회 제69회 하계정기학술대회 (69th KVS Summer Meeting)
+  place: Jeju, Korea
+  kind: Poster
+  award: 학부생 포스터 입상
+  title: Fabrication of Humidity-Responsive Micro Actuators via Meniscus-guided 3D Printing
+  authors: Seong-Jae Eom¹, Jong-Min Lee*
+- date: '2025.08'
+  conference: 한국진공학회 제69회 하계정기학술대회 (69th KVS Summer Meeting)
+  place: Jeju, Korea
+  kind: Poster
+  award: 학부생 포스터 입상
+  title: MEMS용 PEDOT:PSS 마이크로 기둥 배열 MGP 3D 프린팅과 전기용량 특성
+  authors: Ki-Hoon Sung¹, Jong-Min Lee*
+- date: '2025.07'
+  conference: 2025 한국물리학회 강원지부 정기학술발표회
+  place: Chuncheon, Korea
+  kind: Oral
+  title: 메니스커스 기반 3차원 프린팅을 활용한 CNT Bridge 센서 응용
+  authors: Ye-Won Lee¹, Sun-Hwa Gu, Su-Young Bae, Dong-Wook Kim, Jae-Hoon Park, Jong-Min Lee*
+- date: '2025.07'
+  conference: 2025 한국물리학회 강원지부 정기학술발표회
+  place: Chuncheon, Korea
+  kind: Poster
+  title: 플렉서블 기판과 호환 가능한 PEDOT:PSS 미세구조체의 전자기적 특성 연구
+  authors: Myeong-Nam Jeong¹, Hyeon-Seok Seo, Seong-Jae Eom, Hyeok Jeong, Jong-Min Lee*
+- date: '2025.07'
+  conference: 2025 한국물리학회 강원지부 정기학술발표회
+  place: Chuncheon, Korea
+  kind: Poster
+  title: 3D 자립형 금 필러 구조체의 열처리 조건에 따른 표면 형상 변화 분석
+  authors: Hyeon-Seok Seo¹, Seong-Jae Eom, Hyeok Jeong, Jong-Min Lee*, Jong-Min Seo, Gu-Hwan Jung
+- date: '2025.05'
+  conference: 2025 한국바이오칩학회 춘계학술대회 (KBCS Spring Conference)
+  place: Yeosu, Korea
+  kind: Poster
+  title: Dual-Mode Meniscus-Guided 3D-Printed Nanoporous Au Pillars with Thiol SAMs for Neuro Focal Adhesion and SERS sensing
+  authors: Hyeon-Seok Seo¹, Seong-Jae Eom, Hyeok Jeong, Jong-Min Lee*
+- date: '2025.05'
+  conference: 2025 한국바이오칩학회 춘계학술대회 (KBCS Spring Conference)
+  place: Yeosu, Korea
+  kind: Poster
+  title: 'Fabrication of PEDOT/PSS structures Using Meniscus-Guided 3D printing: Prospective Applications in Bio-MEMS'
+  authors: Myeong-Nam Jeong¹, Hyeon-Seok Seo, Damun Heo, Jae-Won Choi, Ki-Hoon Sung, Jong-Min Lee*
+- date: '2025.02'
+  conference: IWAM 2025 (International Workshop on Advanced Materials)
+  place: Ras Al Khaimah, UAE
+  kind: Poster
+  title: Freeform Heterogeneous 3D Nanostructure Fabrication via Meniscus-Guided Printing
+  authors: Damun Heo¹, Vasanthan Devaraj, Thomas Zentgraf, Jong-Min Lee*
+- date: '2025.02'
+  conference: 한국진공학회 제68회 동계정기학술대회 (68th KVS Winter Meeting)
+  place: Pyeongchang, Korea
+  kind: Poster
+  title: 메니스커스 기반 3D 프린팅을 이용한 Sunset Yellow FCF 나노구조체의 제작 및 광학적 특성 연구
+  authors: Damun Heo¹, Jong-Min Lee*
+- date: '2025.02'
+  conference: 한국진공학회 제68회 동계정기학술대회 (68th KVS Winter Meeting)
+  place: Pyeongchang, Korea
+  kind: Poster
+  title: Fabrication and Characterization of Quantum Dot Nanostructures via Meniscus-Guided 3D Nanoprinting
+  authors: Sun-Hwa Gu¹, Ye-Won Lee, Damun Heo, Jong-Min Lee*
+- date: '2025.02'
+  conference: 한국진공학회 제68회 동계정기학술대회 (68th KVS Winter Meeting)
+  place: Pyeongchang, Korea
+  kind: Poster
+  title: Fabrication of SiO₂/Au Porous Nanostructure via Meniscus-guided 3D Printing
+  authors: Seong-Jae Eom¹, Hyeon-Seok Seo, Myeong-Nam Jeong, Damun Heo, Jong-Min Lee*
+- date: '2025.02'
+  conference: 한국진공학회 제68회 동계정기학술대회 (68th KVS Winter Meeting)
+  place: Pyeongchang, Korea
+  kind: Poster
+  title: CNT Electrode fabrication and gas sensor application based on 3D nano-printing
+  authors: Ye-Won Lee¹, Sun-Hwa Gu, Jae-Min Kim, Damun Heo, Jong-Min Lee*
+- date: '2025.02'
+  conference: 한국진공학회 제68회 동계정기학술대회 (68th KVS Winter Meeting)
+  place: Pyeongchang, Korea
+  kind: Poster
+  title: 'Fabrication of PEDOT/PSS structures Using Meniscus-Guided 3D printing: Prospective Applications in Micro-Sensors'
+  authors: Myeong-Nam Jeong¹, Damun Heo, Jae-Won Choi, Jong-Min Lee*
+- date: '2024.08'
+  conference: 한국진공학회 제67회 하계정기학술대회 (67th KVS Summer Meeting)
+  place: Korea
+  kind: Poster
+  award: 제3회 학부생 으뜸포스터 발표상
+  title: Amplifying Fractal Complexity via Innovative Meniscus guided 3D Printing Techniques
+  authors: Hyeon-Seok Seo¹, Jong-Min Lee*
+- date: '2024.07'
+  conference: BME10 (10th International Conference on the Development of Biomedical Engineering in Vietnam)
+  place: Phan Thiet, Vietnam
+  kind: Oral
+  title: Precision Engineering of Complex Structures with Nanoparticles through Meniscus-Guided 3D Printing
+  authors: Hyeon-Seok Seo¹, Damun Heo, Sun-Hwa Gu, Ye-Won Lee, Jong-Min Lee*

@@ -63,11 +63,14 @@ permalink: /publications/
     </div>
     {% if pres.size > 0 %}
     <div class="pres-list">
+      {% assign lasty = "" %}
       {% for c in pres %}
+      {% assign cy = c.date | slice: 0, 4 %}
+      {% if cy != lasty %}<h3 class="pres-year">{{ cy }}</h3>{% assign lasty = cy %}{% endif %}
       <article class="pres-item">
         <div class="pres-date">{{ c.date }}</div>
         <div>
-          <div class="pub-badges"><span class="pub-journal">{{ c.conference }}</span>{% if c.kind %}<span class="badge soft">{{ c.kind }}</span>{% endif %}{% if c.award and c.award != "" %}<span class="badge gold">{{ c.award }}</span>{% endif %}</div>
+          <div class="pub-badges"><span class="pub-journal">{{ c.conference }}</span>{% if c.kind %}<span class="badge soft">{{ c.kind }}</span>{% endif %}{% if c.award and c.award != "" %}<span class="badge gold">{{ c.award }}</span>{% endif %}{% if c.upcoming %}<span class="badge soft">{% include t.html en="Upcoming" ko="예정" %}</span>{% endif %}</div>
           <h4 class="pe-title">{% if c.url and c.url != "" %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h4>
           <p class="pe-authors">{% include authors.html authors=c.authors %}</p>
           <p class="pe-venue">{{ c.conference }}{% if c.place %}, {{ c.place }}{% endif %} ({{ c.date }})</p>

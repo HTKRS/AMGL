@@ -337,6 +337,8 @@ html[data-lang="ko"] em { font-style: normal; }
 #presentations .section-head { border-bottom: 1px solid var(--text); padding-bottom: 10px; margin-bottom: 0; }
 .pres-item { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
 .pres-date { font-size: 14px; color: var(--muted); padding-top: 2px; }
+.pres-year { font-size: 18px; font-weight: 700; margin: 28px 0 0; padding-bottom: 8px; border-bottom: 1px solid var(--line); color: var(--text); }
+.pres-year:first-child { margin-top: 0; }
 .pres-empty { color: var(--muted); font-size: 16px; padding-top: 16px; }
 
 /* research page */

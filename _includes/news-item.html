@@ -30,6 +30,7 @@
   <div class="news-text">
     {%- if kind == "n" -%}
       <span class="en">{{ n.text | markdownify | remove: "<p>" | remove: "</p>" }}</span><span class="ko">{{ n.text_ko | default: n.text | markdownify | remove: "<p>" | remove: "</p>" }}</span>
+      {%- if n.note and n.note != "" %}<span class="en news-contrib"><br>{{ n.note }}</span><span class="ko news-contrib"><br>{{ n.note_ko | default: n.note }}</span>{% endif -%}
       {%- if n.url and n.url != "" %} <a class="news-link" href="{{ n.url }}" target="_blank" rel="noopener">{% if n.source and n.source != "" %}{{ n.source }}{% else %}Link{% endif %}</a>{%- endif -%}
       {%- if n.image and n.image != "" %}<img class="news-img" src="{{ n.image | relative_url }}" alt="" loading="lazy">{% endif -%}
     {%- elsif kind == "a" -%}
@@ -48,9 +49,10 @@
       {%- if p.cover_doi %} <a class="news-link" href="https://doi.org/{{ p.cover_doi }}" target="_blank" rel="noopener">Cover</a>{% endif -%}
     {%- endif -%}
     {%- if kind != "n" and p.type == "journal" and p.impact %}<span class="news-badges">{% include pub-tag.html pub=p %}</span>{% endif -%}
-    {%- if kind == "p" and p.press %}
+    {%- if kind == "p" and p.press %}{%- assign plist = p.press -%}{%- elsif kind == "n" and n.press %}{%- assign plist = n.press -%}{%- else -%}{%- assign plist = nil -%}{%- endif -%}
+    {%- if plist %}
     <ul class="news-press">
-      {%- for a in p.press %}
+      {%- for a in plist %}
       <li><span class="np-src">{{ a.source }}</span><span class="np-date">{{ a.date }}</span><a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.title }}</a></li>
       {%- endfor %}
     </ul>
