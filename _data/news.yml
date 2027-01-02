@@ -59,6 +59,20 @@
   text_ko: "학부연구생 유승주, 최수혁 학생이 합류했습니다. 환영합니다!"
   category: people
   highlight: false
+- date: "2025.09.09"
+  text: "한림대 반도체·디스플레이스쿨, 한국진공학회 학부생 포스터 발표대회 입상"
+  text_ko: "한림대 반도체·디스플레이스쿨, 한국진공학회 학부생 포스터 발표대회 입상"
+  url: http://www.enewstoday.co.kr/news/articleView.html?idxno=2326678
+  source: "이뉴스투데이"
+  category: media
+  highlight: false
+- date: "2025.09.08"
+  text: "한림대, '2025년도 석사과정생 연구장려금 지원사업' 신규과제 잇따라 선정"
+  text_ko: "한림대, '2025년도 석사과정생 연구장려금 지원사업' 신규과제 잇따라 선정"
+  url: https://news.unn.net/news/articleView.html?idxno=583549
+  source: "한국대학신문"
+  category: media
+  highlight: false
 - date: "2025.05"
   text: "Undergraduate intern Hyeok Jeong joined AMGL. Welcome!"
   text_ko: "학부연구생 정혁 학생이 합류했습니다. 환영합니다!"
@@ -98,6 +112,13 @@
   text: "Undergraduate intern Hyeon-Seok Seo joined AMGL. Welcome!"
   text_ko: "학부연구생 서현석 학생이 합류했습니다. 환영합니다!"
   category: people
+  highlight: false
+- date: "2023.06.22"
+  text: "한림대 반도체·디스플레이 스쿨 교수팀 정부 지원사업 선정"
+  text_ko: "한림대 반도체·디스플레이 스쿨 교수팀 정부 지원사업 선정"
+  url: https://www.kado.net/news/articleView.html?idxno=1189778
+  source: "강원도민일보"
+  category: media
   highlight: false
 - date: "2023.03"
   text: "M.S. student Damun Heo joined AMGL. Welcome!"
